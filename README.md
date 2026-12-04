@@ -1,92 +1,106 @@
-# OccasionAI — Occasion-Based Product Recommendation Engine
+# OccasionAI — AI/ML & NLP Occasion-Based Product Recommendation Engine
 
-**OccasionAI** is an NLP-driven gift recommendation engine built with **Python, Scikit-learn (TF-IDF + Cosine Similarity), and FastAPI**, paired with a lightweight **React + TypeScript** frontend for interactive testing. Given an occasion query (such as *Birthday*, *Wedding*, *Diwali*, or *Corporate Gifting*), it normalizes and classifies occasion intent, enforces cross-occasion isolation, and ranks catalog items with similarity scores and matching evidence.
+AI, ML, and NLP gift recommendation engine built with **Python, Scikit-learn (TF-IDF + Cosine Similarity), and FastAPI**, with a **React + TypeScript** UI for testing. Classifies occasion intent, prevents cross-occasion bleed, and ranks items with match scores and evidence.
 
 ---
 
 ## Problem Statement
-
-- **Keyword-Only Search Blindness:** Exact-word title matching misses relevant gifts when the occasion phrase (e.g., *"Housewarming"* or *"Corporate Gifting"*) is not explicitly in the title.
-- **Cross-Occasion Leakage:** Loose matching lets gifts from one occasion bleed into unrelated queries (e.g., romantic Valentine's gifts appearing under Corporate or Baby Shower queries).
-- **Cold-Start Catalogs:** Collaborative filtering requires historical click logs, which are unavailable for curated or newly launched catalogs.
-- **Opaque Rankings:** Standard recommenders return lists without explaining why an item matches the requested occasion.
+- Title keyword search misses relevant gifts when the occasion name isn't in the title.
+- Loose matching causes cross-occasion bleed (e.g., Valentine items in Corporate or Baby Shower results).
+- Cold-start catalogs lack user click history.
+- Unexplained lists hide why an item fits.
 
 ---
 
 ## Project Goal
-
-- **Strict Occasion Precision:** Enforce clean occasion boundaries (`Precision@5 = 1.00` on evaluation queries) using evidence-backed occasion classification and a **6-stage gated TF-IDF recommender**.
-- **Deterministic Offline Enrichment & Zero Runtime LLM Cost:** Pre-process catalog payloads reproducibly (`preprocessing.py` → `data/enriched_products.json`) so runtime inference runs locally with low latency and no external LLM API dependency.
-- **Explainable Output:** Return match confidence scores and explicit matching evidence tags with each recommended item.
+- Keep occasion recommendations accurate (`Precision@5 = 1.00`) using an AI/ML & NLP occasion classifier and **6-stage gated TF-IDF recommender**.
+- Run offline catalog enrichment (`preprocessing.py` → `data/enriched_products.json`) and local ranking with zero runtime LLM API cost.
+- Show similarity scores and match evidence per item.
 
 ---
 
 ## Use Cases
-
-- **Personal Celebrations:** *Birthday*, *Wedding*, *Anniversary*, *Engagement*, *Housewarming*, and *Baby Shower*.
-- **Festive & Seasonal Gifting:** *Diwali*, *Holi*, and *Christmas*.
-- **Corporate Gifting:** Safe, professional gift curation without personal or romantic item overlap.
-- **Cold-Start Catalog Ranking:** Ranked recommendations over structured product payloads (`product_id`, `vendor_id`, `vendor_category`, `vendor_category_desc`, `title`, `description`, `files`).
+- Personal: *Birthday, Wedding, Anniversary, Engagement, Housewarming, Baby Shower*
+- Festive: *Diwali, Holi, Christmas*
+- *Corporate Gifting* without personal/romantic overlap
+- AI/ML & NLP cold-start ranking on product payloads (`product_id`, `vendor_id`, `vendor_category`, `vendor_category_desc`, `title`, `description`, `files`)
 
 ---
 
-## Recommendation Approach
-
-1. **Catalog Normalization & Enrichment (`data_loader.py`, `preprocessing.py`):** Cleans raw fields and builds structured text representations from titles, descriptions, and vendor category metadata into `data/enriched_products.json`.
-2. **Occasion Classification & Alias Handling (`occasion_classifier.py`, `config.py`):** Maps user queries and aliases to canonical occasions with supporting evidence and empty-state handling for unmatched queries.
-3. **6-Stage Gated TF-IDF Ranking (`recommender.py`):** Combines occasion gating and isolation rules with `TfidfVectorizer` and `cosine_similarity` scoring so top results stay aligned with the target occasion.
+## Approach
+1. **Enrichment (`data_loader.py`, `preprocessing.py`):** Cleans catalog fields and builds NLP text features in `data/enriched_products.json`.
+2. **Occasion Classifier (`occasion_classifier.py`, `config.py`):** Maps queries/aliases to occasions with evidence and empty-state handling.
+3. **6-Stage Gated TF-IDF Ranking (`recommender.py`):** Applies occasion gating rules with `TfidfVectorizer` and `cosine_similarity`.
 
 ---
 
 ## Tech Stack
-
-- **AI / ML & NLP:** Python, Scikit-learn (`TfidfVectorizer`, `cosine_similarity`), Custom Occasion Classifier & 6-Stage Gated Ranking Pipeline
-- **Backend API:** FastAPI, Pydantic v2, Uvicorn
-- **Frontend UI:** React 19, TypeScript, Vite, Tailwind CSS
-- **Testing & Verification:** Pytest (`38` automated tests), Headless Chromium UI checks
+- **AI / ML / NLP & Backend:** Python, FastAPI, Pydantic v2, Scikit-learn (`TfidfVectorizer`, `cosine_similarity`), Uvicorn
+- **Frontend:** React 19, TypeScript, Vite, Tailwind CSS
+- **Tests:** Pytest (`38` tests), Headless Chromium UI checks
 
 ---
 
-## API & Frontend Overview
-
-- **Backend API (`FastAPI`):**
-  - `GET /health` — verifies service readiness and loaded catalog/TF-IDF index state.
-  - Recommendation endpoint — accepts an `occasion` query and returns ranked products with relevance scores, match evidence, category, description snippet, and product `files`.
-  - Interactive Swagger docs available at `http://127.0.0.1:8000/docs`.
-- **Frontend (`React + TypeScript`):**
-  - Connects to the FastAPI backend via REST (`VITE_API_URL`) to submit occasion inputs/chips and render ranked product cards inline below the search bar with Light/Dark theme support and local product images.
+## API & Frontend
+- **FastAPI (`http://127.0.0.1:8000/docs`):** `GET /health` and occasion recommendation endpoint serving the AI/ML & NLP ranking pipeline with scores, evidence, category, snippet, and `files`.
+- **React + TypeScript:** Calls the API (`VITE_API_URL`), shows results inline with Light/Dark mode and local images.
 
 ---
 
 ## Project Structure
-
 ```text
 OccasionAI/
 ├── data/
-│   ├── products.json                  # Unmodified copy of source catalog
-│   └── enriched_products.json         # Generated by preprocessing pipeline
+│   ├── products.json
+│   └── enriched_products.json
 ├── app/
-│   ├── main.py                        # FastAPI application & endpoints
-│   ├── config.py                      # Paths, taxonomy, aliases, thresholds
-│   ├── data_loader.py                 # Raw/enriched loading & text cleaning
-│   ├── preprocessing.py               # Reproducible enrichment pipeline
-│   ├── occasion_classifier.py         # Evidence-backed occasion classifier
-│   ├── recommender.py                 # 6-stage gated TF-IDF recommender
-│   └── schemas.py                     # Pydantic v2 models
+│   ├── main.py
+│   ├── config.py
+│   ├── data_loader.py
+│   ├── preprocessing.py
+│   ├── occasion_classifier.py
+│   ├── recommender.py
+│   └── schemas.py
 ├── frontend/
-│   ├── public/image/                  # Local product images
-│   └── src/                           # React + TypeScript UI connected to FastAPI
+│   ├── public/image/
+│   └── src/
 ├── tests/
-│   ├── test_classifier.py             # Classifier, boilerplate & alias tests
-│   ├── test_recommender.py            # Ground-truth & negative isolation tests
-│   └── test_api.py                    # FastAPI endpoint & validation tests
+│   ├── test_classifier.py
+│   ├── test_recommender.py
+│   └── test_api.py
 ├── docs/
-│   ├── DATASET_AUDIT.md               # Full schema & data quality audit
-│   └── RECOMMENDATION_EVALUATION.md   # Metrics, trade-offs & architecture notes
+│   ├── DATASET_AUDIT.md
+│   └── RECOMMENDATION_EVALUATION.md
 ├── screenshots/
-│   ├── occasion-input-state.png       # Discovery UI screenshot
-│   └── product-results-state.png      # Recommendation results screenshot
-├── products.json                      # Root source catalog
+│   ├── occasion-input-state.png
+│   └── product-results-state.png
+├── products.json
 ├── requirements.txt
 ├── .gitignore
 └── README.md
+
+## Local Setup & Run
+
+### 1. Clone
+```bash
+git clone [https://github.com/kailashPatel1/ai-gift-recommender.git](https://github.com/kailashPatel1/ai-gift-recommender.git)
+cd ai-gift-recommender
+
+## Backend
+python -m venv .venv
+# Windows:
+.venv\Scripts\activate
+# macOS / Linux:
+# source .venv/bin/activate
+
+pip install -r requirements.txt
+uvicorn app.main:app --reload --port 8000
+
+## Frontend
+cd frontend
+npm install
+npm run dev
+Open http://localhost:5173
+
+## Note
+Built by me with Python, Scikit-learn, FastAPI, React, and TypeScript for AI/ML & NLP recommendation, taking a little help from ChatGPT alongside my own implementation, review, and testing.
