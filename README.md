@@ -1,59 +1,60 @@
 # OccasionAI — Occasion-Based Product Recommendation Engine
 
-**OccasionAI** is an NLP-driven gift recommendation system built with **Python, Scikit-learn (TF-IDF + Cosine Similarity), and FastAPI**, paired with a **React + TypeScript** interface for interactive occasion testing. Given an occasion query (such as *Birthday*, *Wedding*, *Diwali*, or *Corporate Gifting*), it normalizes and classifies occasion intent, enforces cross-occasion isolation, and ranks catalog items with similarity scores and matching evidence.
+**OccasionAI** is an NLP-driven gift recommendation engine built with **Python, Scikit-learn (TF-IDF + Cosine Similarity), and FastAPI**, paired with a lightweight **React + TypeScript** frontend for interactive testing. Given an occasion query (such as *Birthday*, *Wedding*, *Diwali*, or *Corporate Gifting*), it normalizes and classifies occasion intent, enforces cross-occasion isolation, and ranks catalog items with similarity scores and matching evidence.
 
 ---
 
 ## Problem Statement
 
-Standard product search and basic recommendation filters often struggle with occasion-based gifting:
-- **Keyword-Only Search Blindness:** Exact-word title matching misses relevant products when the occasion phrase (such as *"Housewarming"* or *"Corporate Gifting"*) does not appear verbatim in the product title.
-- **Cross-Occasion Leakage:** Loose matching lets gifts from one occasion bleed into unrelated queries (for example, romantic Valentine's gifts appearing under Corporate or Baby Shower queries).
-- **Cold-Start Catalogs:** Collaborative filtering relies on historical user interaction logs, which are unavailable for newly curated or smaller catalogs.
-- **Opaque Rankings:** Many recommendation tools output lists without explaining why a product matches the requested occasion.
+- **Keyword-Only Search Blindness:** Exact-word title matching misses relevant gifts when the occasion phrase (e.g., *"Housewarming"* or *"Corporate Gifting"*) is not explicitly in the title.
+- **Cross-Occasion Leakage:** Loose matching lets gifts from one occasion bleed into unrelated queries (e.g., romantic Valentine's gifts appearing under Corporate or Baby Shower queries).
+- **Cold-Start Catalogs:** Collaborative filtering requires historical click logs, which are unavailable for curated or newly launched catalogs.
+- **Opaque Rankings:** Standard recommenders return lists without explaining why an item matches the requested occasion.
 
 ---
 
 ## Project Goal
 
-- **Strict Occasion Precision:** Maintain clean occasion boundaries (`Precision@5 = 1.00` on evaluation queries) using evidence-backed occasion classification and a **6-stage gated TF-IDF recommender**.
-- **Deterministic Offline Enrichment & Zero Runtime LLM Cost:** Pre-process and enrich catalog payloads reproducibly (`preprocessing.py` → `data/enriched_products.json`) so runtime inference runs locally with low latency and no external paid LLM API keys.
-- **Explainable Output:** Return match confidence scores and explicit matching evidence tags alongside each recommended item.
-- **Interactive Evaluation UI:** Provide a single-view React + TypeScript interface with occasion input/chips, inline ranked product cards below the input, empty-state handling, Light/Dark theme support, and local product images.
+- **Strict Occasion Precision:** Enforce clean occasion boundaries (`Precision@5 = 1.00` on evaluation queries) using evidence-backed occasion classification and a **6-stage gated TF-IDF recommender**.
+- **Deterministic Offline Enrichment & Zero Runtime LLM Cost:** Pre-process catalog payloads reproducibly (`preprocessing.py` → `data/enriched_products.json`) so runtime inference runs locally with low latency and no external LLM API dependency.
+- **Explainable Output:** Return match confidence scores and explicit matching evidence tags with each recommended item.
 
 ---
 
 ## Use Cases
 
-- **Personal Celebrations:** Finding gifts for *Birthday*, *Wedding*, *Anniversary*, *Engagement*, *Housewarming*, and *Baby Shower*.
-- **Festive & Seasonal Gifting:** Recommending relevant items for *Diwali*, *Holi*, and *Christmas*.
-- **Corporate Gifting:** Surfacing appropriate gifts for *Corporate Gifting* without personal or romantic item overlap.
-- **Cold-Start Catalog Ranking:** Serving ranked occasion recommendations on curated product payloads (`product_id` / `productId`, `vendor_id` / `vendorId`, `vendor_category`, `vendor_category_desc`, `title`, `description`, `files`).
+- **Personal Celebrations:** *Birthday*, *Wedding*, *Anniversary*, *Engagement*, *Housewarming*, and *Baby Shower*.
+- **Festive & Seasonal Gifting:** *Diwali*, *Holi*, and *Christmas*.
+- **Corporate Gifting:** Safe, professional gift curation without personal or romantic item overlap.
+- **Cold-Start Catalog Ranking:** Ranked recommendations over structured product payloads (`product_id`, `vendor_id`, `vendor_category`, `vendor_category_desc`, `title`, `description`, `files`).
 
 ---
 
 ## Recommendation Approach
 
-Instead of relying purely on uncalibrated keyword search or external LLM calls at request time, the system uses:
-1. **Catalog Normalization & Enrichment (`data_loader.py`, `preprocessing.py`):** Extracts catalog fields cleanly and builds structured text representations from titles, descriptions, and vendor category metadata into `data/enriched_products.json`.
-2. **Occasion Classification & Alias Handling (`occasion_classifier.py`, `config.py`):** Maps user queries and aliases to canonical occasions with supporting evidence and fallback/empty-state handling when a query is unrecognized or unmatched.
-3. **6-Stage Gated TF-IDF Ranking (`recommender.py`):** Combines occasion gating/isolation rules with `TfidfVectorizer` and `cosine_similarity` scoring so high-similarity items stay aligned with the target occasion.
+1. **Catalog Normalization & Enrichment (`data_loader.py`, `preprocessing.py`):** Cleans raw fields and builds structured text representations from titles, descriptions, and vendor category metadata into `data/enriched_products.json`.
+2. **Occasion Classification & Alias Handling (`occasion_classifier.py`, `config.py`):** Maps user queries and aliases to canonical occasions with supporting evidence and empty-state handling for unmatched queries.
+3. **6-Stage Gated TF-IDF Ranking (`recommender.py`):** Combines occasion gating and isolation rules with `TfidfVectorizer` and `cosine_similarity` scoring so top results stay aligned with the target occasion.
 
 ---
 
 ## Tech Stack
 
-- **ML & Backend:** Python, FastAPI, Pydantic v2, Scikit-learn (`TfidfVectorizer`, `cosine_similarity`), Uvicorn
-- **Frontend:** React 19, TypeScript, Vite, Tailwind CSS
-- **Testing & Verification:** Pytest (`38` automated tests across classifier, recommender, and API), Headless Chromium UI checks
+- **AI / ML & NLP:** Python, Scikit-learn (`TfidfVectorizer`, `cosine_similarity`), Custom Occasion Classifier & 6-Stage Gated Ranking Pipeline
+- **Backend API:** FastAPI, Pydantic v2, Uvicorn
+- **Frontend UI:** React 19, TypeScript, Vite, Tailwind CSS
+- **Testing & Verification:** Pytest (`38` automated tests), Headless Chromium UI checks
 
 ---
 
-## API Usage
+## API & Frontend Overview
 
-Start the FastAPI backend (default `http://127.0.0.1:8000`) and inspect interactive docs at `/docs`:
-- **Health Check:** `GET /health` — verifies service status and loaded catalog/model readiness.
-- **Recommendations:** Query or payload endpoint accepting an `occasion` string and returning ranked products with relevance scores, match evidence, title, category, description snippet, and media `files`.
+- **Backend API (`FastAPI`):**
+  - `GET /health` — verifies service readiness and loaded catalog/TF-IDF index state.
+  - Recommendation endpoint — accepts an `occasion` query and returns ranked products with relevance scores, match evidence, category, description snippet, and product `files`.
+  - Interactive Swagger docs available at `http://127.0.0.1:8000/docs`.
+- **Frontend (`React + TypeScript`):**
+  - Connects to the FastAPI backend via REST (`VITE_API_URL`) to submit occasion inputs/chips and render ranked product cards inline below the search bar with Light/Dark theme support and local product images.
 
 ---
 
@@ -74,7 +75,7 @@ OccasionAI/
 │   └── schemas.py                     # Pydantic v2 models
 ├── frontend/
 │   ├── public/image/                  # Local product images
-│   └── src/                           # React + TypeScript storefront
+│   └── src/                           # React + TypeScript UI connected to FastAPI
 ├── tests/
 │   ├── test_classifier.py             # Classifier, boilerplate & alias tests
 │   ├── test_recommender.py            # Ground-truth & negative isolation tests
