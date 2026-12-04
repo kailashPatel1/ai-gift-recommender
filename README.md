@@ -81,7 +81,7 @@ OccasionAI/
 
 ## Local Setup & Run
 
-### 1. Clone
+## 1. Clone
 ```bash
 git clone [https://github.com/kailashPatel1/ai-gift-recommender.git](https://github.com/kailashPatel1/ai-gift-recommender.git)
 cd ai-gift-recommender
