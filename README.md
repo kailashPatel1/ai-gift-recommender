@@ -79,29 +79,48 @@ OccasionAI/
 ├── .gitignore
 └── README.md
 
-**Local Setup & Run**
+## Local Setup & Run
 
-## 1. Clone
+### 1. Clone Repository
+
 ```bash
-git clone [https://github.com/kailashPatel1/ai-gift-recommender.git](https://github.com/kailashPatel1/ai-gift-recommender.git)
+git clone https://github.com/kailashPatel1/ai-gift-recommender.git
 cd ai-gift-recommender
+```
 
- **Backend**
+### 2. Backend Setup
+
+```bash
 python -m venv .venv
-# Windows:
-.venv\Scripts\activate
-# macOS / Linux:
-# source .venv/bin/activate
+```
 
+**Windows:**
+```bash
+.venv\Scripts\activate
+```
+
+**macOS / Linux:**
+```bash
+source .venv/bin/activate
+```
+
+```bash
 pip install -r requirements.txt
 uvicorn app.main:app --reload --port 8000
+```
 
-**Frontend**
+### 3. Frontend Setup
+
+```bash
 cd frontend
 npm install
 npm run dev
-Open http://localhost:5173
+```
 
-## Note
-## Note
-Designed, implemented, and tested by me using Python, Scikit-learn, FastAPI, React, and TypeScript for AI/ML & NLP recommendation. Used **Gemini** occasionally for brainstorming and quick reference alongside my own implementation, review, and testing.
+**Open:** http://localhost:5173
+
+### Note
+
+Designed, implemented, and tested by me using **Python, Scikit-learn, FastAPI, React, and TypeScript** for AI/ML and NLP-based recommendations.
+
+Used **Gemini** occasionally for brainstorming and quick reference, alongside my own implementation, code review, and testing.
