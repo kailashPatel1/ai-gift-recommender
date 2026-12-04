@@ -1,0 +1,3707 @@
+[
+  {
+    "product_id": "cml23srgd00bima01wk8mku8u",
+    "vendor_id": "cml21tavh00a7ma018cjo99db",
+    "vendor_category": "cml0ug1d6003to201xuwjkmcn",
+    "category": "Gift Wrapping & Stationery",
+    "title": "Gift Wrapping",
+    "slug": "gift-wrapping-The Gift Atelier",
+    "brand": "The Gift Atelier",
+    "description": "Our Gift Accessories are designed to elevate every gift with thoughtful detail and refined style. From elegant wrapping and premium boxes to ribbons, Our Gift Wrapping service adds the perfect finishing touch to every present. Using premium materials and refined details, each gift is carefully wrapped to reflect thoughtfulness, style, and care.",
+    "short_description": "Our Gift Accessories are designed to elevate every gift with thoughtful detail and refined style. From elegant wrapping and premium boxes to ribbons,",
+    "description_snippet": "Our Gift Wrapping service adds the perfect finishing touch to every present. Using premium materials and refined details, each gift is carefully wrapped to reflect...",
+    "image_url": "https://s3aws.emilo.in/products/1769851348474-322c67f6-af06-4ab9-b9d4-4205721d8b0a.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769851348474-322c67f6-af06-4ab9-b9d4-4205721d8b0a.png"
+    ],
+    "price": 499.0,
+    "stock": 148,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cmmertyb80001v8m8kl9qc977",
+    "vendor_id": "cmkz7h435001nns01320dbdva",
+    "vendor_category": "cmkz57wza0012ns0162oh4obo",
+    "category": "Chocolates & Confectionery",
+    "title": "Dark Chocolate",
+    "slug": "dark-chocolate-bloom by the hour",
+    "brand": "KA",
+    "description": "Rich and smooth dark chocolate with intense cocoa flavor for true chocolate lovers. Dark Chocolate by KA is crafted for those who appreciate the bold and intense flavor of premium cocoa. Made with high-quality ingredients, this chocolate delivers a smooth texture and rich taste in every bite. Perfect for enjoying as a snack, gifting to loved ones, or using in desserts and baking recipes. Its deep cocoa flavor and balanced sweetness create a luxurious chocolate experience.",
+    "short_description": "Rich and smooth dark chocolate with intense cocoa flavor for true chocolate lovers.",
+    "description_snippet": "Dark Chocolate by KA is crafted for those who appreciate the bold and intense flavor of premium cocoa. Made with high-quality ingredients, this chocolate delivers a smooth...",
+    "image_url": "https://s3aws.emilo.in/products/1772794093295-7eb4ba46-3111-431b-84e9-222abf9fcad0.webp",
+    "files": [
+      "https://s3aws.emilo.in/products/1772794093295-7eb4ba46-3111-431b-84e9-222abf9fcad0.webp"
+    ],
+    "price": 1.0,
+    "stock": 99,
+    "status": "REVIEW_REQUIRED",
+    "is_approved": false,
+    "is_deleted": false,
+    "is_eligible": false,
+    "ineligible_reasons": [
+      "status_not_active:REVIEW_REQUIRED",
+      "not_approved"
+    ],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cmlavyh2a0005v8ool6hzt8s4",
+    "vendor_id": "cmkz7h435001nns01320dbdva",
+    "vendor_category": "cmkz54pbm000vns019mokm8dp",
+    "category": "Fresh Flowers & Bouquets",
+    "title": "Flower",
+    "slug": "flower-bloom by the hour",
+    "brand": "KA",
+    "description": "A beautifully arranged bouquet of hand-picked flowers designed to brighten any moment. Perfect for birthdays, celebrations, or simply showing someone you care Bring natural beauty into every moment with our premium fresh flower bouquet, carefully handcrafted by expert florists. Each bouquet features a stunning selection of seasonal blooms, vibrant colors, and delicate fragrances that instantly elevate any occasion. Whether you're celebrating a birthday, anniversary, wedding, or simply sending love, this bouquet delivers elegance and emotion in every petal.",
+    "short_description": "A beautifully arranged bouquet of hand-picked flowers designed to brighten any moment. Perfect for birthdays, celebrations, or simply showing someone you care",
+    "description_snippet": "Bring natural beauty into every moment with our premium fresh flower bouquet, carefully handcrafted by expert florists. Each bouquet features a stunning selection of seasonal...",
+    "image_url": "https://s3aws.emilo.in/products/1770382374184-2da1a960-f4c5-4f19-af31-62ebcbdcae30.jpeg",
+    "files": [
+      "https://s3aws.emilo.in/products/1770382374184-2da1a960-f4c5-4f19-af31-62ebcbdcae30.jpeg"
+    ],
+    "price": 400.0,
+    "stock": 50,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": false,
+    "manual_review_reasons": [],
+    "occasion_tags": [
+      {
+        "occasion": "Wedding",
+        "confidence": 0.9,
+        "evidence": [
+          "Explicit 'wedding' in product description"
+        ],
+        "match_type": "explicit_description"
+      },
+      {
+        "occasion": "Birthday",
+        "confidence": 0.9,
+        "evidence": [
+          "Explicit 'birthdays' in product description"
+        ],
+        "match_type": "explicit_description"
+      },
+      {
+        "occasion": "Anniversary",
+        "confidence": 0.9,
+        "evidence": [
+          "Explicit 'anniversary' in product description"
+        ],
+        "match_type": "explicit_description"
+      }
+    ],
+    "occasions": [
+      "Wedding",
+      "Birthday",
+      "Anniversary"
+    ]
+  },
+  {
+    "product_id": "cml25lds400fgma0155hp1at1",
+    "vendor_id": "cml24w7at00e0ma01492d51nh",
+    "vendor_category": "cml256swj00elma01jdp2zgfb",
+    "category": "Festive & Luxury Gift Hampers",
+    "title": "Diwali Dry fruits hampers",
+    "slug": "diwali-dry-fruits-hampers-Joy of Giving",
+    "brand": "Joy of Giving",
+    "description": "Our Dry Fruits Hampers are thoughtfully curated with the finest selection of premium nuts and dried fruits. Beautifully presented and rich in flavor, Our Diwali Dry Fruits Hampers are thoughtfully curated to celebrate the spirit of prosperity, health, and togetherness. Featuring a premium selection of handpicked dry fruits, beautifully packed in elegant festive packaging, each hamper reflects tradition with a touch of luxury.",
+    "short_description": "Our Dry Fruits Hampers are thoughtfully curated with the finest selection of premium nuts and dried fruits. Beautifully presented and rich in flavor,",
+    "description_snippet": "Our Diwali Dry Fruits Hampers are thoughtfully curated to celebrate the spirit of prosperity, health, and togetherness. Featuring a premium selection of handpicked dry fruits,...",
+    "image_url": "https://s3aws.emilo.in/products/1769854364081-1dba5a79-474b-4183-b7ea-2865cc74f368.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769854364081-1dba5a79-474b-4183-b7ea-2865cc74f368.png"
+    ],
+    "price": 1999.0,
+    "stock": 70,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": false,
+    "manual_review_reasons": [],
+    "occasion_tags": [
+      {
+        "occasion": "Diwali",
+        "confidence": 0.98,
+        "evidence": [
+          "Explicit 'Diwali' in title",
+          "Explicit 'Diwali' in product description"
+        ],
+        "match_type": "explicit_title"
+      }
+    ],
+    "occasions": [
+      "Diwali"
+    ]
+  },
+  {
+    "product_id": "cmm1welo2001ns0012jpknfwr",
+    "vendor_id": "cmm1utr2m000fs001jt7nk7d6",
+    "vendor_category": "cml0g5j3g0002sc01qobq1n72",
+    "category": "Corporate Gifts & Accessories",
+    "title": "Black T Shirt",
+    "slug": "black-t-shirt-Giftwala",
+    "brand": "BlissCloth",
+    "description": "Premium quality cotton fabric",
+    "short_description": "Premium quality cotton fabric",
+    "description_snippet": "Premium quality cotton fabric",
+    "image_url": "https://s3aws.emilo.in/products/1772015715285-ad7e213b-960b-465b-a3c8-00d6ee9a769e.jpg",
+    "files": [
+      "https://s3aws.emilo.in/products/1772015715285-ad7e213b-960b-465b-a3c8-00d6ee9a769e.jpg"
+    ],
+    "price": 350.0,
+    "stock": 90,
+    "status": "DRAFT",
+    "is_approved": false,
+    "is_deleted": false,
+    "is_eligible": false,
+    "ineligible_reasons": [
+      "status_not_active:DRAFT",
+      "not_approved"
+    ],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cmmxgiyuv0001v86gwypmc4am",
+    "vendor_id": "cmkz7h435001nns01320dbdva",
+    "vendor_category": "cmkz54pbm000vns019mokm8dp",
+    "category": "Fresh Flowers & Bouquets",
+    "title": "Flower",
+    "slug": "flower-bloom by the hour-t7duskal",
+    "brand": "KA",
+    "description": "Elegant cherry blossom bouquet for romantic occasions A beautifully arranged cherry blossom bouquet featuring soft pink petals, perfect for gifting on romantic occasions. Handpicked flowers with a mild soothing fragrance.",
+    "short_description": "Elegant cherry blossom bouquet for romantic occasions",
+    "description_snippet": "A beautifully arranged cherry blossom bouquet featuring soft pink petals, perfect for gifting on romantic occasions. Handpicked flowers with a mild soothing fragrance.",
+    "image_url": "https://s3aws.emilo.in/products/1773923961770-bd3e01af-95c6-45b4-a6b2-95c1e54131f1.jpg",
+    "files": [
+      "https://s3aws.emilo.in/products/1773923961770-bd3e01af-95c6-45b4-a6b2-95c1e54131f1.jpg"
+    ],
+    "price": 1299.0,
+    "stock": 50,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": false,
+    "manual_review_reasons": [],
+    "occasion_tags": [
+      {
+        "occasion": "Valentine's Day",
+        "confidence": 0.76,
+        "evidence": [
+          "Strong domain evidence (romantic) in Fresh Flowers & Bouquets"
+        ],
+        "match_type": "domain_attribute"
+      }
+    ],
+    "occasions": [
+      "Valentine's Day"
+    ]
+  },
+  {
+    "product_id": "cmmkj7nx9001gqk016c1f6zza",
+    "vendor_id": "cmmkat4mb000mry01135ghc8j",
+    "vendor_category": "cmkz57wza0012ns0162oh4obo",
+    "category": "Chocolates & Confectionery",
+    "title": "Chocolate",
+    "slug": "chocolate-newGift",
+    "brand": "DRchoco",
+    "description": "good quality good quailty",
+    "short_description": "good quality",
+    "description_snippet": "Chocolate (limited catalog description available).",
+    "image_url": "https://s3aws.emilo.in/products/1773142414599-298d422d-3ea0-4188-947e-00b1aa609245.jpg",
+    "files": [
+      "https://s3aws.emilo.in/products/1773142414599-298d422d-3ea0-4188-947e-00b1aa609245.jpg"
+    ],
+    "price": 56.0,
+    "stock": 299,
+    "status": "REVIEW_REQUIRED",
+    "is_approved": false,
+    "is_deleted": false,
+    "is_eligible": false,
+    "ineligible_reasons": [
+      "status_not_active:REVIEW_REQUIRED",
+      "not_approved"
+    ],
+    "has_noisy_description": true,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "gibberish_or_placeholder_description"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cmlhz2lfz000tpe01f78qs0zb",
+    "vendor_id": "cmlhmss4f0001rr01d43r1fuo",
+    "vendor_category": "cml0g6qev0007sc01d1wj96mo",
+    "category": "Apparel & Ethnic Wear",
+    "title": "PRINT",
+    "slug": "print-Diksha Design and Print",
+    "brand": "DIKSHA DESIGN AND PRINT",
+    "description": "this group is created by Deepesh for clothes",
+    "short_description": "this group is created by Deepesh for clothes",
+    "description_snippet": "PRINT (limited catalog description available).",
+    "image_url": "https://s3aws.emilo.in/products/1770810869282-1ff2b930-0823-4cbb-be53-ab55f6230732.jpg",
+    "files": [
+      "https://s3aws.emilo.in/products/1770810869282-1ff2b930-0823-4cbb-be53-ab55f6230732.jpg"
+    ],
+    "price": 100.0,
+    "stock": 102,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": true,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "gibberish_or_placeholder_description"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cmm39yjan0001v83cei2iir99",
+    "vendor_id": "cmkz7h435001nns01320dbdva",
+    "vendor_category": "cml0uasxm003eo201thwvbg5l",
+    "category": "Fragrances & Aromatic Candles",
+    "title": "Premium Fresh Flower Bouquet – Rose & Peony 50ml Eau de Parfum",
+    "slug": "premium-fresh-flower-bouquet-rose-peony-50ml-eau-de-parfum-bloom by the hour",
+    "brand": "Bloom Essence",
+    "description": "Elegant rose and peony fragrance with long-lasting floral freshness for special occasions. Experience the refined charm of blooming roses blended with delicate peony petals. This Eau de Parfum delivers a sophisticated floral aroma that lingers beautifully throughout the day. Perfect for anniversaries, romantic evenings, and elegant gatherings.",
+    "short_description": "Elegant rose and peony fragrance with long-lasting floral freshness for special occasions.",
+    "description_snippet": "Experience the refined charm of blooming roses blended with delicate peony petals. This Eau de Parfum delivers a sophisticated floral aroma that lingers beautifully throughout...",
+    "image_url": "https://s3aws.emilo.in/products/1772098946838-410ca055-2ace-4f55-8184-cc64cc4b8389.jpg",
+    "files": [
+      "https://s3aws.emilo.in/products/1772098946838-410ca055-2ace-4f55-8184-cc64cc4b8389.jpg"
+    ],
+    "price": 2499.0,
+    "stock": 120,
+    "status": "DRAFT",
+    "is_approved": false,
+    "is_deleted": false,
+    "is_eligible": false,
+    "ineligible_reasons": [
+      "status_not_active:DRAFT",
+      "not_approved"
+    ],
+    "has_noisy_description": false,
+    "manual_review": false,
+    "manual_review_reasons": [],
+    "occasion_tags": [
+      {
+        "occasion": "Anniversary",
+        "confidence": 0.9,
+        "evidence": [
+          "Explicit 'anniversaries' in product description"
+        ],
+        "match_type": "explicit_description"
+      },
+      {
+        "occasion": "Valentine's Day",
+        "confidence": 0.76,
+        "evidence": [
+          "Strong domain evidence (romantic) in Fragrances & Aromatic Candles"
+        ],
+        "match_type": "domain_attribute"
+      }
+    ],
+    "occasions": [
+      "Anniversary",
+      "Valentine's Day"
+    ]
+  },
+  {
+    "product_id": "cmmkk9q1k0007s201pyd2xwfb",
+    "vendor_id": "cmmk5jwis0001ry01x6xj2fqa",
+    "vendor_category": "cmkz57wza0012ns0162oh4obo",
+    "category": "Chocolates & Confectionery",
+    "title": "Chocolate",
+    "slug": "chocolate-FreshMart Retail Pvt Ltd",
+    "brand": "chocolate",
+    "description": "Buy your favorite chocolate new chocolate",
+    "short_description": "Buy your favorite chocolate",
+    "description_snippet": "Chocolate (limited catalog description available).",
+    "image_url": "https://s3aws.emilo.in/products/1773144189833-3cd3861f-aa2c-4f32-80c6-55af3fd86c68.jpg",
+    "files": [
+      "https://s3aws.emilo.in/products/1773144189833-3cd3861f-aa2c-4f32-80c6-55af3fd86c68.jpg"
+    ],
+    "price": 100.0,
+    "stock": 1000,
+    "status": "REVIEW_REQUIRED",
+    "is_approved": false,
+    "is_deleted": false,
+    "is_eligible": false,
+    "ineligible_reasons": [
+      "status_not_active:REVIEW_REQUIRED",
+      "not_approved"
+    ],
+    "has_noisy_description": true,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "gibberish_or_placeholder_description"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cmkzaq7ea0068ns01f4me9ffh",
+    "vendor_id": "cmkz7h435001nns01320dbdva",
+    "vendor_category": "cmkz592k20018ns012ju457bg",
+    "category": "Wrist Watches",
+    "title": "Rose gold watch",
+    "slug": "rose-gold-watch-DFGFHGF",
+    "brand": "KA",
+    "description": "A stylish rose gold wrist watch designed to add elegance to your everyday look. Upgrade your style with this Rose Gold Wrist Watch from Bloom by the Hour. Designed for people who appreciate minimal yet sophisticated accessories, this watch combines timeless elegance with modern aesthetics. The premium rose gold finish gives the watch a luxurious and fashionable appearance, making it a perfect accessory for daily wear, office outfits, or special occasions. Its sleek dial and comfortable strap ensure both style and comfort throughout the day.",
+    "short_description": "A stylish rose gold wrist watch designed to add elegance to your everyday look.",
+    "description_snippet": "Upgrade your style with this Rose Gold Wrist Watch from Bloom by the Hour. Designed for people who appreciate minimal yet sophisticated accessories, this watch combines...",
+    "image_url": "https://s3aws.emilo.in/products/1769752528887-3a307155-3a0f-486b-a69e-34be7a344394.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769752528887-3a307155-3a0f-486b-a69e-34be7a344394.png"
+    ],
+    "price": 2499.0,
+    "stock": 60,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "ambiguous_generic_occasion_language"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cmljfnh1i002zr101o4cw1laz",
+    "vendor_id": "cmlhmss4f0001rr01d43r1fuo",
+    "vendor_category": "cml0g6qev0007sc01d1wj96mo",
+    "category": "Apparel & Ethnic Wear",
+    "title": "BIKE AND CAR PRINTED",
+    "slug": "bike-and-car-printed-Diksha Design and Print",
+    "brand": "DIKSHA DESIGN AND PRINT",
+    "description": "this group is created by Deepesh for clothes",
+    "short_description": "this group is created by Deepesh for clothes",
+    "description_snippet": "BIKE AND CAR PRINTED (limited catalog description available).",
+    "image_url": "https://s3aws.emilo.in/products/1770899184103-cd7e1931-711a-4bb0-bc71-48737b7eaf74.jpg",
+    "files": [
+      "https://s3aws.emilo.in/products/1770899184103-cd7e1931-711a-4bb0-bc71-48737b7eaf74.jpg"
+    ],
+    "price": 1000.0,
+    "stock": 1979,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": true,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "gibberish_or_placeholder_description"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cmlm19lbt000aoi01a7ek3tnr",
+    "vendor_id": "cmlhmss4f0001rr01d43r1fuo",
+    "vendor_category": "cml0olc910039pw01177zda8g",
+    "category": "Jewelry & Fashion Accessories",
+    "title": "for jewellery",
+    "slug": "for-jewellery-Diksha Design and Print",
+    "brand": "deepchand jwellers.",
+    "description": "deepesh created",
+    "short_description": "deepesh created",
+    "description_snippet": "for jewellery (limited catalog description available).",
+    "image_url": "https://s3aws.emilo.in/products/1771056418341-a685d461-4e2c-4d43-ba11-dc4042366315.jpg",
+    "files": [
+      "https://s3aws.emilo.in/products/1771056418341-a685d461-4e2c-4d43-ba11-dc4042366315.jpg"
+    ],
+    "price": 100000.0,
+    "stock": 100,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": true,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "gibberish_or_placeholder_description"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml0s6fu1000ho2019rj4ktpr",
+    "vendor_id": "cml0rdjct008ypw014fhrq2vs",
+    "vendor_category": "cml0r659g008tpw018zqjkdkb",
+    "category": "Eco-Friendly Home & Decor",
+    "title": "Bamboo lifestyle products",
+    "slug": "bamboo-lifestyle-products-The Calm Planet",
+    "brand": "The Calm Planet",
+    "description": "Thoughtfully curated gifts made from plant-derived, natural materials for conscious living. Sustainable everyday essentials made from natural bamboo, designed to be durable, eco-friendly, and stylish.",
+    "short_description": "Thoughtfully curated gifts made from plant-derived, natural materials for conscious living.",
+    "description_snippet": "Sustainable everyday essentials made from natural bamboo, designed to be durable, eco-friendly, and stylish.",
+    "image_url": "https://s3aws.emilo.in/products/1769771364181-2e96cc81-4361-4edb-ac2d-57b2440f749f.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769771364181-2e96cc81-4361-4edb-ac2d-57b2440f749f.png"
+    ],
+    "price": 1999.0,
+    "stock": 100,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cmkz9pq4v003ons015tcyfqxk",
+    "vendor_id": "cmkz7h435001nns01320dbdva",
+    "vendor_category": "cmkz54pbm000vns019mokm8dp",
+    "category": "Fresh Flowers & Bouquets",
+    "title": "lilies",
+    "slug": "lilies-DFGFHGF",
+    "brand": "KA",
+    "description": "lilies This Fresh Flowers Collection offers hand-picked flowers curated for freshness, elegance, and lasting beauty. Available in multiple colors, flower types, and fragrance profiles, these flowers are perfect for gifting, home décor, weddings, and celebrations. Each bouquet follows consistent quality standards and is packaged with care to ensure optimal freshness on delivery.",
+    "short_description": "lilies",
+    "description_snippet": "This Fresh Flowers Collection offers hand-picked flowers curated for freshness, elegance, and lasting beauty. Available in multiple colors, flower types, and fragrance...",
+    "image_url": "https://s3aws.emilo.in/products/1769753523115-024c548a-24c4-4790-b52c-f2dfeea13e11.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769753523115-024c548a-24c4-4790-b52c-f2dfeea13e11.png"
+    ],
+    "price": 799.0,
+    "stock": 120,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": false,
+    "manual_review_reasons": [],
+    "occasion_tags": [
+      {
+        "occasion": "Wedding",
+        "confidence": 0.9,
+        "evidence": [
+          "Explicit 'weddings' in product description"
+        ],
+        "match_type": "explicit_description"
+      }
+    ],
+    "occasions": [
+      "Wedding"
+    ]
+  },
+  {
+    "product_id": "cmkz9xndy004ans01uvo9v1at",
+    "vendor_id": "cmkz7h435001nns01320dbdva",
+    "vendor_category": "cmkz54pbm000vns019mokm8dp",
+    "category": "Fresh Flowers & Bouquets",
+    "title": "Marigold",
+    "slug": "flower-DFGFHGF-v7tpt8ug",
+    "brand": "KA",
+    "description": "Marigold This Fresh Flowers Collection offers hand-picked flowers curated for freshness, elegance, and lasting beauty. Available in multiple colors, flower types, and fragrance profiles, these flowers are perfect for gifting, home décor, weddings, and celebrations. Each bouquet follows consistent quality standards and is packaged with care to ensure optimal freshness on delivery.",
+    "short_description": "Marigold",
+    "description_snippet": "This Fresh Flowers Collection offers hand-picked flowers curated for freshness, elegance, and lasting beauty. Available in multiple colors, flower types, and fragrance...",
+    "image_url": "https://s3aws.emilo.in/products/1769753472608-969ec7c2-f42e-4538-8101-8f967d6cad71.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769753472608-969ec7c2-f42e-4538-8101-8f967d6cad71.png"
+    ],
+    "price": 499.0,
+    "stock": 210,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": false,
+    "manual_review_reasons": [],
+    "occasion_tags": [
+      {
+        "occasion": "Wedding",
+        "confidence": 0.9,
+        "evidence": [
+          "Explicit 'weddings' in product description"
+        ],
+        "match_type": "explicit_description"
+      }
+    ],
+    "occasions": [
+      "Wedding"
+    ]
+  },
+  {
+    "product_id": "cml0jypzv0001mw01ceaou3bv",
+    "vendor_id": "cml0i1dhe0045sc01oucstij6",
+    "vendor_category": "cml0g5j3g0002sc01qobq1n72",
+    "category": "Corporate Gifts & Accessories",
+    "title": "Self-Care Kits",
+    "slug": "self-care-kits-Gifftery Corporate Gifts",
+    "brand": "Gifftery",
+    "description": "Focused on comfort, health, and work-life balance. This kit serves as a reminder that well-being matters. Designed for use at home or in the office, it encourages moments of calm and self-reflection, helping employees maintain balance in fast-paced work environments.",
+    "short_description": "Focused on comfort, health, and work-life balance.",
+    "description_snippet": "This kit serves as a reminder that well-being matters. Designed for use at home or in the office, it encourages moments of calm and self-reflection, helping employees maintain...",
+    "image_url": "https://s3aws.emilo.in/products/1769757568802-e2282cc9-60c9-4af3-85f7-31f59120af73.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769757568802-e2282cc9-60c9-4af3-85f7-31f59120af73.png"
+    ],
+    "price": 3499.0,
+    "stock": 40,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": false,
+    "manual_review_reasons": [],
+    "occasion_tags": [
+      {
+        "occasion": "Corporate Gifting",
+        "confidence": 0.9,
+        "evidence": [
+          "Explicit 'in the office' in product description"
+        ],
+        "match_type": "explicit_description"
+      }
+    ],
+    "occasions": [
+      "Corporate Gifting"
+    ]
+  },
+  {
+    "product_id": "cml20pss4007tma019c2px1zk",
+    "vendor_id": "cml1zgm3a004jma010n42n89c",
+    "vendor_category": "cml0uasxm003eo201thwvbg5l",
+    "category": "Fragrances & Aromatic Candles",
+    "title": "FLORIA Perfume",
+    "slug": "floria-perfume-Veloria",
+    "brand": "Veloria",
+    "description": "A timeless scent that lingers like a beautiful memory. A timeless floral aroma that leaves skin smooth and scented.",
+    "short_description": "A timeless scent that lingers like a beautiful memory.",
+    "description_snippet": "A timeless floral aroma that leaves skin smooth and scented.",
+    "image_url": "https://s3aws.emilo.in/products/1769846695288-d23b669a-dd83-4ad6-a0fd-6c1cdd7eeee5.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769846695288-d23b669a-dd83-4ad6-a0fd-6c1cdd7eeee5.png"
+    ],
+    "price": 1599.0,
+    "stock": 100,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cmkza1g82004jns01pdnf1irc",
+    "vendor_id": "cmkz7h435001nns01320dbdva",
+    "vendor_category": "cmkz57wza0012ns0162oh4obo",
+    "category": "Chocolates & Confectionery",
+    "title": "Dark chocolate",
+    "slug": "dark-chocolate-DFGFHGF",
+    "brand": "KA",
+    "description": "Chocolates",
+    "short_description": "Chocolates",
+    "description_snippet": "Dark chocolate (limited catalog description available).",
+    "image_url": "https://s3aws.emilo.in/products/1769753209375-eb02c81d-3ca3-49f1-9b94-76642d245556.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769753209375-eb02c81d-3ca3-49f1-9b94-76642d245556.png"
+    ],
+    "price": 299.0,
+    "stock": 158,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": true,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "gibberish_or_placeholder_description"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cmkza3zx5004sns0124g7gwss",
+    "vendor_id": "cmkz7h435001nns01320dbdva",
+    "vendor_category": "cmkz57wza0012ns0162oh4obo",
+    "category": "Chocolates & Confectionery",
+    "title": "White chocolates",
+    "slug": "white-chocolates-DFGFHGF",
+    "brand": "KA",
+    "description": "Chocolates",
+    "short_description": "Chocolates",
+    "description_snippet": "White chocolates (limited catalog description available).",
+    "image_url": "https://s3aws.emilo.in/products/1769753334983-e4164350-85b9-4102-9f05-f4c6b98e4b45.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769753334983-e4164350-85b9-4102-9f05-f4c6b98e4b45.png"
+    ],
+    "price": 249.0,
+    "stock": 112,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": true,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "gibberish_or_placeholder_description"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cmkz9s28n003xns015yfwwgtf",
+    "vendor_id": "cmkz7h435001nns01320dbdva",
+    "vendor_category": "cmkz54pbm000vns019mokm8dp",
+    "category": "Fresh Flowers & Bouquets",
+    "title": "Tulips",
+    "slug": "flower-DFGFHGF-skw9zvli",
+    "brand": "KA",
+    "description": "tulips Premium fresh flowers available in vibrant colors and soothing fragrances, ideal for gifting and special occasions.",
+    "short_description": "tulips",
+    "description_snippet": "Premium fresh flowers available in vibrant colors and soothing fragrances, ideal for gifting and special occasions.",
+    "image_url": "https://s3aws.emilo.in/products/1769753499582-c0c9f6f3-a961-4fc4-a8b3-61da748d60f8.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769753499582-c0c9f6f3-a961-4fc4-a8b3-61da748d60f8.png"
+    ],
+    "price": 999.0,
+    "stock": 108,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "ambiguous_generic_occasion_language"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cmkz8m2lc002ens01sagxf4aa",
+    "vendor_id": "cmkz7h435001nns01320dbdva",
+    "vendor_category": "cmkz54pbm000vns019mokm8dp",
+    "category": "Fresh Flowers & Bouquets",
+    "title": "rose",
+    "slug": "flower-DFGFHGF",
+    "brand": "KA",
+    "description": "gcdyuvdcbdjhbc",
+    "short_description": "gcdyuvdcbdjhbc",
+    "description_snippet": "rose (limited catalog description available).",
+    "image_url": "https://s3aws.emilo.in/products/1769753576619-f43bb5cc-d6b4-43ce-ac7e-76c327c42e2b.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769753576619-f43bb5cc-d6b4-43ce-ac7e-76c327c42e2b.png"
+    ],
+    "price": 2500.0,
+    "stock": 15,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": true,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "gibberish_or_placeholder_description"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cmkza61ob0051ns01g5cmzox3",
+    "vendor_id": "cmkz7h435001nns01320dbdva",
+    "vendor_category": "cmkz57wza0012ns0162oh4obo",
+    "category": "Chocolates & Confectionery",
+    "title": "Milk chocolate",
+    "slug": "milk-chocolate-DFGFHGF",
+    "brand": "KA",
+    "description": "Deliciously smooth milk chocolate crafted with quality cocoa and fresh milk, delivering a rich and creamy flavor everyone loves. KA Milk Chocolate is a deliciously smooth and creamy treat made from high-quality cocoa and fresh milk. Each bite melts perfectly in your mouth, delivering a rich chocolate flavor that satisfies every sweet craving.",
+    "short_description": "Deliciously smooth milk chocolate crafted with quality cocoa and fresh milk, delivering a rich and creamy flavor everyone loves.",
+    "description_snippet": "KA Milk Chocolate is a deliciously smooth and creamy treat made from high-quality cocoa and fresh milk. Each bite melts perfectly in your mouth, delivering a rich chocolate...",
+    "image_url": "https://s3aws.emilo.in/products/1769753311231-68a8dfd2-79d8-4224-a99e-7071908bc342.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769753311231-68a8dfd2-79d8-4224-a99e-7071908bc342.png"
+    ],
+    "price": 349.0,
+    "stock": 108,
+    "status": "REVIEW_REQUIRED",
+    "is_approved": false,
+    "is_deleted": false,
+    "is_eligible": false,
+    "ineligible_reasons": [
+      "status_not_active:REVIEW_REQUIRED",
+      "not_approved"
+    ],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cmkzao2o4005zns018vskde0q",
+    "vendor_id": "cmkz7h435001nns01320dbdva",
+    "vendor_category": "cmkz592k20018ns012ju457bg",
+    "category": "Wrist Watches",
+    "title": "Metallic silver watch",
+    "slug": "black-watch-DFGFHGF",
+    "brand": "KA",
+    "description": "A sleek metallic silver wrist watch that blends modern style with everyday functionality. Enhance your everyday style with this Metallic Silver Watch by KA, designed for those who appreciate simplicity and elegance. The watch features a refined silver metallic finish that gives it a modern and sophisticated look, making it suitable for daily wear as well as special occasions. Built with a clean dial and durable construction, this watch ensures both style and reliability. The comfortable strap and lightweight design make it easy to wear throughout the day without compromising on comfort.",
+    "short_description": "A sleek metallic silver wrist watch that blends modern style with everyday functionality.",
+    "description_snippet": "Enhance your everyday style with this Metallic Silver Watch by KA, designed for those who appreciate simplicity and elegance. The watch features a refined silver metallic...",
+    "image_url": "https://s3aws.emilo.in/products/1769752618839-9235a40e-df56-4ef5-85d4-4617468f5ecf.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769752618839-9235a40e-df56-4ef5-85d4-4617468f5ecf.png"
+    ],
+    "price": 1499.0,
+    "stock": 80,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "ambiguous_generic_occasion_language"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cmkzas2z0006hns01wrdkdhmr",
+    "vendor_id": "cmkz7h435001nns01320dbdva",
+    "vendor_category": "cmkz592k20018ns012ju457bg",
+    "category": "Wrist Watches",
+    "title": "Black Watch",
+    "slug": "watch-DFGFHGF",
+    "brand": "KA",
+    "description": "wrist watch description",
+    "short_description": "wrist watch",
+    "description_snippet": "Black Watch (limited catalog description available).",
+    "image_url": "https://s3aws.emilo.in/products/1769752569062-cd5a3331-ac54-4dc3-98e4-7b9f4b9adda8.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769752569062-cd5a3331-ac54-4dc3-98e4-7b9f4b9adda8.png"
+    ],
+    "price": 2999.0,
+    "stock": 30,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": true,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "gibberish_or_placeholder_description"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml0k49no0009mw01wvphqyiu",
+    "vendor_id": "cml0i1dhe0045sc01oucstij6",
+    "vendor_category": "cml0g5j3g0002sc01qobq1n72",
+    "category": "Corporate Gifts & Accessories",
+    "title": "Health & Fitness Gifts",
+    "slug": "health-fitness-gifts-Gifftery Corporate Gifts",
+    "brand": "Gifftery",
+    "description": "Focused on comfort, health, and work-life balance. This kit promotes movement, hydration, and everyday fitness as part of a balanced work routine. Ideal for supporting employee engagement, physical health, and overall workplace performance.",
+    "short_description": "Focused on comfort, health, and work-life balance.",
+    "description_snippet": "This kit promotes movement, hydration, and everyday fitness as part of a balanced work routine. Ideal for supporting employee engagement, physical health, and overall workplace...",
+    "image_url": "https://s3aws.emilo.in/products/1769757826937-74f9e1fb-8eab-4c3b-a97d-7f7727da8a8e.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769757826937-74f9e1fb-8eab-4c3b-a97d-7f7727da8a8e.png"
+    ],
+    "price": 4499.0,
+    "stock": 30,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": false,
+    "manual_review_reasons": [],
+    "occasion_tags": [
+      {
+        "occasion": "Corporate Gifting",
+        "confidence": 0.9,
+        "evidence": [
+          "Explicit 'employee engagement' in product description"
+        ],
+        "match_type": "explicit_description"
+      }
+    ],
+    "occasions": [
+      "Corporate Gifting"
+    ]
+  },
+  {
+    "product_id": "cml0k89cs000hmw011761nqxa",
+    "vendor_id": "cml0i1dhe0045sc01oucstij6",
+    "vendor_category": "cml0g5j3g0002sc01qobq1n72",
+    "category": "Corporate Gifts & Accessories",
+    "title": "Mental Wellness Gifts",
+    "slug": "mental-wellness-gifts-Gifftery Corporate Gifts",
+    "brand": "Gifftery",
+    "description": "Focused on comfort, health, and work-life balance. This kit supports everyday mental wellness through simple, practical tools that encourage calm, clarity, and self-awareness. Ideal for fostering a culture that values psychological safety and employee well-being.",
+    "short_description": "Focused on comfort, health, and work-life balance.",
+    "description_snippet": "This kit supports everyday mental wellness through simple, practical tools that encourage calm, clarity, and self-awareness. Ideal for fostering a culture that values...",
+    "image_url": "https://s3aws.emilo.in/products/1769758013346-4cf69609-2e9c-4582-b205-16ef420e72ed.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769758013346-4cf69609-2e9c-4582-b205-16ef420e72ed.png"
+    ],
+    "price": 2499.0,
+    "stock": 50,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": false,
+    "manual_review_reasons": [],
+    "occasion_tags": [
+      {
+        "occasion": "Corporate Gifting",
+        "confidence": 0.9,
+        "evidence": [
+          "Explicit 'employee well-being' in product description"
+        ],
+        "match_type": "explicit_description"
+      }
+    ],
+    "occasions": [
+      "Corporate Gifting"
+    ]
+  },
+  {
+    "product_id": "cml0kbgjj000pmw01hzp8vlsy",
+    "vendor_id": "cml0i1dhe0045sc01oucstij6",
+    "vendor_category": "cml0g5j3g0002sc01qobq1n72",
+    "category": "Corporate Gifts & Accessories",
+    "title": "Rollerball pens",
+    "slug": "rollerball-pens-Gifftery Corporate Gifts",
+    "brand": "Gifftery",
+    "description": "Sleek, refined, and built for everyday excellence, this premium pen is a timeless corporate gift that blends style with function.",
+    "short_description": "Sleek, refined, and built for everyday excellence, this premium pen is a timeless corporate gift that blends style with function.",
+    "description_snippet": "Sleek, refined, and built for everyday excellence, this premium pen is a timeless corporate gift that blends style with function.",
+    "image_url": "https://s3aws.emilo.in/products/1769758164165-36a93a60-e898-4b05-8794-15cada304fb8.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769758164165-36a93a60-e898-4b05-8794-15cada304fb8.png"
+    ],
+    "price": 499.0,
+    "stock": 120,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": false,
+    "manual_review_reasons": [],
+    "occasion_tags": [
+      {
+        "occasion": "Corporate Gifting",
+        "confidence": 0.9,
+        "evidence": [
+          "Explicit 'corporate gift' in product description"
+        ],
+        "match_type": "explicit_description"
+      }
+    ],
+    "occasions": [
+      "Corporate Gifting"
+    ]
+  },
+  {
+    "product_id": "cml0keatk000xmw01qsjlva5z",
+    "vendor_id": "cml0i1dhe0045sc01oucstij6",
+    "vendor_category": "cml0g5j3g0002sc01qobq1n72",
+    "category": "Corporate Gifts & Accessories",
+    "title": "Fountain Pens",
+    "slug": "pen-Gifftery Corporate Gifts",
+    "brand": "Gifftery",
+    "description": "Sleek, refined, and built for everyday excellence, this premium pen is a timeless corporate gift that blends style with function.",
+    "short_description": "Sleek, refined, and built for everyday excellence, this premium pen is a timeless corporate gift that blends style with function.",
+    "description_snippet": "Sleek, refined, and built for everyday excellence, this premium pen is a timeless corporate gift that blends style with function.",
+    "image_url": "https://s3aws.emilo.in/products/1769758296392-28f55648-402d-4b68-ae0f-e7b72197b58f.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769758296392-28f55648-402d-4b68-ae0f-e7b72197b58f.png"
+    ],
+    "price": 699.0,
+    "stock": 100,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": false,
+    "manual_review_reasons": [],
+    "occasion_tags": [
+      {
+        "occasion": "Corporate Gifting",
+        "confidence": 0.9,
+        "evidence": [
+          "Explicit 'corporate gift' in product description"
+        ],
+        "match_type": "explicit_description"
+      }
+    ],
+    "occasions": [
+      "Corporate Gifting"
+    ]
+  },
+  {
+    "product_id": "cml0kmucz001bmw01sl0zdfsg",
+    "vendor_id": "cml0i1dhe0045sc01oucstij6",
+    "vendor_category": "cml0g5j3g0002sc01qobq1n72",
+    "category": "Corporate Gifts & Accessories",
+    "title": "Metal pens",
+    "slug": "metal-pens-Gifftery Corporate Gifts",
+    "brand": "Gifftery",
+    "description": "Sleek, refined, and built for everyday excellence, this premium pen is a timeless corporate gift that blends style with function.",
+    "short_description": "Sleek, refined, and built for everyday excellence, this premium pen is a timeless corporate gift that blends style with function.",
+    "description_snippet": "Sleek, refined, and built for everyday excellence, this premium pen is a timeless corporate gift that blends style with function.",
+    "image_url": "https://s3aws.emilo.in/products/1769758694763-966a349a-59fb-44f6-9968-22e54df704e9.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769758694763-966a349a-59fb-44f6-9968-22e54df704e9.png"
+    ],
+    "price": 799.0,
+    "stock": 80,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": false,
+    "manual_review_reasons": [],
+    "occasion_tags": [
+      {
+        "occasion": "Corporate Gifting",
+        "confidence": 0.9,
+        "evidence": [
+          "Explicit 'corporate gift' in product description"
+        ],
+        "match_type": "explicit_description"
+      }
+    ],
+    "occasions": [
+      "Corporate Gifting"
+    ]
+  },
+  {
+    "product_id": "cml0kpr9r001jmw016jm8pai6",
+    "vendor_id": "cml0i1dhe0045sc01oucstij6",
+    "vendor_category": "cml0g5j3g0002sc01qobq1n72",
+    "category": "Corporate Gifts & Accessories",
+    "title": "Executive pens",
+    "slug": "executive-pens-Gifftery Corporate Gifts",
+    "brand": "Gifftery",
+    "description": "Sleek, refined, and built for everyday excellence, this premium pen is a timeless corporate gift that blends style with function.",
+    "short_description": "Sleek, refined, and built for everyday excellence, this premium pen is a timeless corporate gift that blends style with function.",
+    "description_snippet": "Sleek, refined, and built for everyday excellence, this premium pen is a timeless corporate gift that blends style with function.",
+    "image_url": "https://s3aws.emilo.in/products/1769758830935-99678bf4-6ba5-489d-a90e-8b05523c4a89.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769758830935-99678bf4-6ba5-489d-a90e-8b05523c4a89.png"
+    ],
+    "price": 899.0,
+    "stock": 30,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": false,
+    "manual_review_reasons": [],
+    "occasion_tags": [
+      {
+        "occasion": "Corporate Gifting",
+        "confidence": 0.9,
+        "evidence": [
+          "Explicit 'corporate gift' in product description"
+        ],
+        "match_type": "explicit_description"
+      }
+    ],
+    "occasions": [
+      "Corporate Gifting"
+    ]
+  },
+  {
+    "product_id": "cml0ku816001rmw015908bil4",
+    "vendor_id": "cml0i1dhe0045sc01oucstij6",
+    "vendor_category": "cml0g5j3g0002sc01qobq1n72",
+    "category": "Corporate Gifts & Accessories",
+    "title": "Vintage Watch",
+    "slug": "vintage-watch-Gifftery Corporate Gifts",
+    "brand": "Gifftery",
+    "description": "Watch(wall & wrist)",
+    "short_description": "Watch(wall & wrist)",
+    "description_snippet": "Vintage Watch (limited catalog description available).",
+    "image_url": "https://s3aws.emilo.in/products/1769759038288-daaf8c14-89d5-499d-bb39-18c42238442a.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769759038288-daaf8c14-89d5-499d-bb39-18c42238442a.png"
+    ],
+    "price": 3499.0,
+    "stock": 30,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": true,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "gibberish_or_placeholder_description"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml0kxb0e0020mw017ux99ryo",
+    "vendor_id": "cml0i1dhe0045sc01oucstij6",
+    "vendor_category": "cml0g5j3g0002sc01qobq1n72",
+    "category": "Corporate Gifts & Accessories",
+    "title": "Rosegold watch",
+    "slug": "rosegold-watch-Gifftery Corporate Gifts",
+    "brand": "Gifftery",
+    "description": "Watch(wrist)",
+    "short_description": "Watch(wrist)",
+    "description_snippet": "Rosegold watch (limited catalog description available).",
+    "image_url": "https://s3aws.emilo.in/products/1769759182415-fba7bca0-b049-4b63-9037-7a7f2ef8e9f3.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769759182415-fba7bca0-b049-4b63-9037-7a7f2ef8e9f3.png"
+    ],
+    "price": 2999.0,
+    "stock": 40,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": true,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "gibberish_or_placeholder_description"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml0l17250028mw01p4yguaxv",
+    "vendor_id": "cml0i1dhe0045sc01oucstij6",
+    "vendor_category": "cml0g5j3g0002sc01qobq1n72",
+    "category": "Corporate Gifts & Accessories",
+    "title": "Metallic Gold Watch",
+    "slug": "metallic-gold-watch-Gifftery Corporate Gifts",
+    "brand": "Gifftery",
+    "description": "Watch(wall & wrist)",
+    "short_description": "Watch(wall & wrist)",
+    "description_snippet": "Metallic Gold Watch (limited catalog description available).",
+    "image_url": "https://s3aws.emilo.in/products/1769759362209-281188b3-bada-4de9-ae85-81f53e5f2a7f.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769759362209-281188b3-bada-4de9-ae85-81f53e5f2a7f.png"
+    ],
+    "price": 2499.0,
+    "stock": 30,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": true,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "gibberish_or_placeholder_description"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml0m61ra001hrw01l6kja65j",
+    "vendor_id": "cml0ln0lv0001rw01o58y93gt",
+    "vendor_category": "cml0g6qev0007sc01d1wj96mo",
+    "category": "Apparel & Ethnic Wear",
+    "title": "Shirts",
+    "slug": "shirts-Threads 'n' Thoughts",
+    "brand": "Threads 'n' Thoughts",
+    "description": "Designed for a polished and professional look, this office wear combines comfort, quality, and timeless style. Ideal for everyday work environments, it supports confidence and ease throughout the workday.",
+    "short_description": "Designed for a polished and professional look, this office wear combines comfort, quality, and timeless style. Ideal for everyday work environments, i",
+    "description_snippet": "Designed for a polished and professional look, this office wear combines comfort, quality, and timeless style. Ideal for everyday work environments, it supports confidence and...",
+    "image_url": "https://s3aws.emilo.in/products/1769761270830-14f8ec2b-430f-4ec3-b070-c56a7cf4170f.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769761270830-14f8ec2b-430f-4ec3-b070-c56a7cf4170f.png"
+    ],
+    "price": 1499.0,
+    "stock": 60,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml0m89gx001rrw013ov8h7po",
+    "vendor_id": "cml0ln0lv0001rw01o58y93gt",
+    "vendor_category": "cml0g6qev0007sc01d1wj96mo",
+    "category": "Apparel & Ethnic Wear",
+    "title": "Office wears",
+    "slug": "office-wears-Threads 'n' Thoughts",
+    "brand": "Threads 'n' Thoughts",
+    "description": "Designed for a polished and professional look, this office wear combines comfort, quality, and timeless style. Ideal for everyday work environments, it supports confidence and ease throughout the workday.",
+    "short_description": "Designed for a polished and professional look, this office wear combines comfort, quality, and timeless style. Ideal for everyday work environments, i",
+    "description_snippet": "Designed for a polished and professional look, this office wear combines comfort, quality, and timeless style. Ideal for everyday work environments, it supports confidence and...",
+    "image_url": "https://s3aws.emilo.in/products/1769761374425-a0d3a73b-c506-459d-b6cc-e877cace2ba8.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769761374425-a0d3a73b-c506-459d-b6cc-e877cace2ba8.png"
+    ],
+    "price": 499.0,
+    "stock": 60,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml0mbgse0021rw01r15yl1nb",
+    "vendor_id": "cml0ln0lv0001rw01o58y93gt",
+    "vendor_category": "cml0g6qev0007sc01d1wj96mo",
+    "category": "Apparel & Ethnic Wear",
+    "title": "Cargos",
+    "slug": "cargos-Threads 'n' Thoughts",
+    "brand": "Threads 'n' Thoughts",
+    "description": "Denim Cargos Designed for comfort and functionality, these cargo pants feature a relaxed fit with practical pocket detailing. Perfect for everyday wear, offering ease of movement without compromising on style.",
+    "short_description": "Denim Cargos",
+    "description_snippet": "Designed for comfort and functionality, these cargo pants feature a relaxed fit with practical pocket detailing. Perfect for everyday wear, offering ease of movement without...",
+    "image_url": "https://s3aws.emilo.in/products/1769761522961-06bf4c9f-b2b9-43d7-a2e9-9140f2a8c65a.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769761522961-06bf4c9f-b2b9-43d7-a2e9-9140f2a8c65a.png"
+    ],
+    "price": 1499.0,
+    "stock": 50,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml0mduph002brw01tleotpuq",
+    "vendor_id": "cml0ln0lv0001rw01o58y93gt",
+    "vendor_category": "cml0g6qev0007sc01d1wj96mo",
+    "category": "Apparel & Ethnic Wear",
+    "title": "Baggy Jeans",
+    "slug": "baggy-jeans-Threads 'n' Thoughts",
+    "brand": "Threads 'n' Thoughts",
+    "description": "Designed for ease, movement, and all-day comfort. This bottom wear features a relaxed yet polished fit, making it suitable for work-from-home days, ca A modern take on classic denim. These jeans offer a comfortable, roomy fit with a clean finish, making them ideal for casual work environments and off-duty styling.",
+    "short_description": "Designed for ease, movement, and all-day comfort. This bottom wear features a relaxed yet polished fit, making it suitable for work-from-home days, ca",
+    "description_snippet": "A modern take on classic denim. These jeans offer a comfortable, roomy fit with a clean finish, making them ideal for casual work environments and off-duty styling.",
+    "image_url": "https://s3aws.emilo.in/products/1769761634757-88dc2268-b1c6-43a3-836b-1115de2106a5.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769761634757-88dc2268-b1c6-43a3-836b-1115de2106a5.png"
+    ],
+    "price": 1999.0,
+    "stock": 60,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml0mg76v002qrw01644p2w9j",
+    "vendor_id": "cml0ln0lv0001rw01o58y93gt",
+    "vendor_category": "cml0g6qev0007sc01d1wj96mo",
+    "category": "Apparel & Ethnic Wear",
+    "title": "Pants",
+    "slug": "pants-Threads 'n' Thoughts",
+    "brand": "Threads 'n' Thoughts",
+    "description": "Designed for ease, movement, and all-day comfort. This bottom wear features a relaxed yet polished fit, making it suitable for work-from-home days, ca Tailored for a polished yet comfortable look, these pants offer a refined structure with flexibility for all-day movement.",
+    "short_description": "Designed for ease, movement, and all-day comfort. This bottom wear features a relaxed yet polished fit, making it suitable for work-from-home days, ca",
+    "description_snippet": "Tailored for a polished yet comfortable look, these pants offer a refined structure with flexibility for all-day movement.",
+    "image_url": "https://s3aws.emilo.in/products/1769761744535-60d0e260-ff2f-4bc8-bc51-86612e8d1295.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769761744535-60d0e260-ff2f-4bc8-bc51-86612e8d1295.png"
+    ],
+    "price": 1999.0,
+    "stock": 50,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml0nxc9c0001pw010t7d2h6b",
+    "vendor_id": "cml0ln0lv0001rw01o58y93gt",
+    "vendor_category": "cml0g6qev0007sc01d1wj96mo",
+    "category": "Apparel & Ethnic Wear",
+    "title": "Round Neck Tshirts",
+    "slug": "round-neck-tshirts-Threads 'n' Thoughts",
+    "brand": "Threads 'n' Thoughts",
+    "description": "Designed for comfort, durability, and effortless style. This T-shirt features a soft, breathable fabric with a clean, modern fit—ideal for everyday we Designed with a comfortable fit and breathable fabric, this T-shirt offers all-day ease while maintaining a polished, modern look.",
+    "short_description": "Designed for comfort, durability, and effortless style. This T-shirt features a soft, breathable fabric with a clean, modern fit—ideal for everyday we",
+    "description_snippet": "Designed with a comfortable fit and breathable fabric, this T-shirt offers all-day ease while maintaining a polished, modern look.",
+    "image_url": "https://s3aws.emilo.in/products/1769764222678-9c88f937-8392-4745-8e82-ad9ff6cc76bc.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769764222678-9c88f937-8392-4745-8e82-ad9ff6cc76bc.png"
+    ],
+    "price": 799.0,
+    "stock": 120,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml0nzx2z000bpw01xqinpk2l",
+    "vendor_id": "cml0ln0lv0001rw01o58y93gt",
+    "vendor_category": "cml0g6qev0007sc01d1wj96mo",
+    "category": "Apparel & Ethnic Wear",
+    "title": "Polo neck tshirts(women)",
+    "slug": "polo-neck-tshirtswomen-Threads 'n' Thoughts",
+    "brand": "Threads 'n' Thoughts",
+    "description": "Designed for comfort, durability, and effortless style. This T-shirt features a soft, breathable fabric with a clean, modern fit—ideal for everyday wear A classic blend of comfort and sophistication. This polo neck T-shirt features a structured collar and breathable fabric, making it suitable for both casual and semi-formal settings.",
+    "short_description": "Designed for comfort, durability, and effortless style. This T-shirt features a soft, breathable fabric with a clean, modern fit—ideal for everyday wear",
+    "description_snippet": "A classic blend of comfort and sophistication. This polo neck T-shirt features a structured collar and breathable fabric, making it suitable for both casual and semi-formal...",
+    "image_url": "https://s3aws.emilo.in/products/1769764343736-dc6fa83f-2b98-445c-a662-e5d7a763cce8.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769764343736-dc6fa83f-2b98-445c-a662-e5d7a763cce8.png"
+    ],
+    "price": 1299.0,
+    "stock": 100,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml0o2evd000lpw01oah03r3x",
+    "vendor_id": "cml0ln0lv0001rw01o58y93gt",
+    "vendor_category": "cml0g6qev0007sc01d1wj96mo",
+    "category": "Apparel & Ethnic Wear",
+    "title": "Polo neck tshirts(Men)",
+    "slug": "polo-neck-tshirtsmen-Threads 'n' Thoughts",
+    "brand": "Threads 'n' Thoughts",
+    "description": "Designed for comfort, durability, and effortless style. This T-shirt features a soft, breathable fabric with a clean, modern fit—ideal for everyday we Crafted from high-quality fabric for a smooth feel and long-lasting wear. This polo delivers comfort, durability, and a sharp, professional appearance.",
+    "short_description": "Designed for comfort, durability, and effortless style. This T-shirt features a soft, breathable fabric with a clean, modern fit—ideal for everyday we",
+    "description_snippet": "Crafted from high-quality fabric for a smooth feel and long-lasting wear. This polo delivers comfort, durability, and a sharp, professional appearance.",
+    "image_url": "https://s3aws.emilo.in/products/1769764459543-900a42fe-280e-4a6b-9244-c292ed2bff2c.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769764459543-900a42fe-280e-4a6b-9244-c292ed2bff2c.png"
+    ],
+    "price": 1399.0,
+    "stock": 100,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml0o5rle000vpw01kw67b9b4",
+    "vendor_id": "cml0ln0lv0001rw01o58y93gt",
+    "vendor_category": "cml0g6qev0007sc01d1wj96mo",
+    "category": "Apparel & Ethnic Wear",
+    "title": "Kashmiri Suits",
+    "slug": "kashmiri-suits-Threads 'n' Thoughts",
+    "brand": "Threads 'n' Thoughts",
+    "description": "A modern interpretation of traditional Indian attire. Designed with comfort, versatility, and sophistication in mind, this collection blends heritage Inspired by the rich heritage of Kashmir, this suit set features intricate detailing and graceful silhouettes. Crafted for comfort and elegance, it reflects timeless craftsmanship with a modern touch.",
+    "short_description": "A modern interpretation of traditional Indian attire. Designed with comfort, versatility, and sophistication in mind, this collection blends heritage",
+    "description_snippet": "Inspired by the rich heritage of Kashmir, this suit set features intricate detailing and graceful silhouettes. Crafted for comfort and elegance, it reflects timeless...",
+    "image_url": "https://s3aws.emilo.in/products/1769764616008-5bd5ce34-bbc8-4231-b69a-e53d55de6088.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769764616008-5bd5ce34-bbc8-4231-b69a-e53d55de6088.png"
+    ],
+    "price": 2999.0,
+    "stock": 110,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml0o9fj50015pw01swdwik5l",
+    "vendor_id": "cml0ln0lv0001rw01o58y93gt",
+    "vendor_category": "cml0g6qev0007sc01d1wj96mo",
+    "category": "Apparel & Ethnic Wear",
+    "title": "Straigh fit Kurtis",
+    "slug": "straigh-fit-kurtis-Threads 'n' Thoughts",
+    "brand": "Threads 'n' Thoughts",
+    "description": "A modern interpretation of traditional Indian attire. Designed with comfort, versatility, and sophistication in mind, this collection blends heritage aesthetics with contemporary styling.",
+    "short_description": "A modern interpretation of traditional Indian attire. Designed with comfort, versatility, and sophistication in mind, this collection blends heritage",
+    "description_snippet": "A modern interpretation of traditional Indian attire. Designed with comfort, versatility, and sophistication in mind, this collection blends heritage aesthetics with...",
+    "image_url": "https://s3aws.emilo.in/products/1769764786265-36db0bdc-39ab-41c3-8c9a-9ef19a9c9829.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769764786265-36db0bdc-39ab-41c3-8c9a-9ef19a9c9829.png"
+    ],
+    "price": 1499.0,
+    "stock": 80,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml0ocdk2001fpw01q5ruobld",
+    "vendor_id": "cml0ln0lv0001rw01o58y93gt",
+    "vendor_category": "cml0g6qev0007sc01d1wj96mo",
+    "category": "Apparel & Ethnic Wear",
+    "title": "Ready to wear Sarees",
+    "slug": "indian-wear-Threads 'n' Thoughts",
+    "brand": "Threads 'n' Thoughts",
+    "description": "A modern interpretation of traditional Indian attire. Designed with comfort, versatility, and sophistication in mind, this collection blends heritage aesthetics with contemporary styling.",
+    "short_description": "A modern interpretation of traditional Indian attire. Designed with comfort, versatility, and sophistication in mind, this collection blends heritage",
+    "description_snippet": "A modern interpretation of traditional Indian attire. Designed with comfort, versatility, and sophistication in mind, this collection blends heritage aesthetics with...",
+    "image_url": "https://s3aws.emilo.in/products/1769764923854-0e0438e1-6016-49c2-8c9a-84d657ae8d11.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769764923854-0e0438e1-6016-49c2-8c9a-84d657ae8d11.png"
+    ],
+    "price": 6999.0,
+    "stock": 50,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml0pg8cw0051pw01yrblziq6",
+    "vendor_id": "cml0ou6za003epw01w2xomzqt",
+    "vendor_category": "cml0olc910039pw01177zda8g",
+    "category": "Jewelry & Fashion Accessories",
+    "title": "Gold Choker Necklave",
+    "slug": "gold-necklave-THE Jewel Room",
+    "brand": "The Jewel Room",
+    "description": "Designed to add effortless elegance to any outfit, this necklace features a refined design with a polished finish—perfect for everyday wear or special Elegant imitation gold choker with a refined finish, designed to elevate festive and statement looks effortlessly.",
+    "short_description": "Designed to add effortless elegance to any outfit, this necklace features a refined design with a polished finish—perfect for everyday wear or special",
+    "description_snippet": "Elegant imitation gold choker with a refined finish, designed to elevate festive and statement looks effortlessly.",
+    "image_url": "https://s3aws.emilo.in/products/1769766783880-c4bdbd6f-66fc-44bc-8dff-5b192d94646c.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769766783880-c4bdbd6f-66fc-44bc-8dff-5b192d94646c.png"
+    ],
+    "price": 4599.0,
+    "stock": 100,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml0pijat0059pw01g3xuc465",
+    "vendor_id": "cml0ou6za003epw01w2xomzqt",
+    "vendor_category": "cml0olc910039pw01177zda8g",
+    "category": "Jewelry & Fashion Accessories",
+    "title": "Multicolor Choker Necklace",
+    "slug": "multicolor-choker-necklace-THE Jewel Room",
+    "brand": "The Jewel Room",
+    "description": "Designed to add effortless elegance to any outfit, this necklace features a refined design with a polished finish—perfect for everyday wear or special A vibrant choker featuring multicolor detailing with a polished finish, perfect for adding a bold and elegant touch to festive and occasion wear.",
+    "short_description": "Designed to add effortless elegance to any outfit, this necklace features a refined design with a polished finish—perfect for everyday wear or special",
+    "description_snippet": "A vibrant choker featuring multicolor detailing with a polished finish, perfect for adding a bold and elegant touch to festive and occasion wear.",
+    "image_url": "https://s3aws.emilo.in/products/1769766891626-80284f26-b856-4aef-a11a-2f1c1c9c880e.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769766891626-80284f26-b856-4aef-a11a-2f1c1c9c880e.png"
+    ],
+    "price": 3999.0,
+    "stock": 100,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml0pnb0t005hpw01powh3eml",
+    "vendor_id": "cml0ou6za003epw01w2xomzqt",
+    "vendor_category": "cml0olc910039pw01177zda8g",
+    "category": "Jewelry & Fashion Accessories",
+    "title": "Rosegold Necklace",
+    "slug": "rosegold-necklace-THE Jewel Room",
+    "brand": "The Jewel Room",
+    "description": "Designed to add effortless elegance to any outfit, this necklace features a refined design with a polished finish—perfect for everyday wear or special A delicate rose gold–finish necklace with a minimal design, perfect for everyday elegance and effortless layering.",
+    "short_description": "Designed to add effortless elegance to any outfit, this necklace features a refined design with a polished finish—perfect for everyday wear or special",
+    "description_snippet": "A delicate rose gold–finish necklace with a minimal design, perfect for everyday elegance and effortless layering.",
+    "image_url": "https://s3aws.emilo.in/products/1769767113864-bf774bfa-4719-423b-9c52-e85febec2627.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769767113864-bf774bfa-4719-423b-9c52-e85febec2627.png"
+    ],
+    "price": 2999.0,
+    "stock": 100,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml0ppucu005ppw01i4b99hpm",
+    "vendor_id": "cml0ou6za003epw01w2xomzqt",
+    "vendor_category": "cml0olc910039pw01177zda8g",
+    "category": "Jewelry & Fashion Accessories",
+    "title": "Silver Layered Nacklace",
+    "slug": "silver-layered-nacklace-THE Jewel Room",
+    "brand": "The Jewel Room",
+    "description": "Designed to add effortless elegance to any outfit, this necklace features a refined design with a polished finish—perfect for everyday wear or special A stylish layered necklace with a sleek silver finish, designed to add modern elegance and effortless charm to everyday and occasion wear.",
+    "short_description": "Designed to add effortless elegance to any outfit, this necklace features a refined design with a polished finish—perfect for everyday wear or special",
+    "description_snippet": "A stylish layered necklace with a sleek silver finish, designed to add modern elegance and effortless charm to everyday and occasion wear.",
+    "image_url": "https://s3aws.emilo.in/products/1769767232648-cb87403e-8d88-45ab-abeb-17b406c5972d.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769767232648-cb87403e-8d88-45ab-abeb-17b406c5972d.png"
+    ],
+    "price": 2499.0,
+    "stock": 100,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml0pv9wj005xpw0194oxy18s",
+    "vendor_id": "cml0ou6za003epw01w2xomzqt",
+    "vendor_category": "cml0olc910039pw01177zda8g",
+    "category": "Jewelry & Fashion Accessories",
+    "title": "Silver Stone Bracelet",
+    "slug": "bracelet-THE Jewel Room",
+    "brand": "The Jewel Room",
+    "description": "Designed for effortless elegance, this bracelet features a refined finish that complements both casual and dressy looks. A versatile accessory for eve An elegant bracelet featuring silver tones accented with stones, designed to add subtle sparkle to everyday and festive looks.",
+    "short_description": "Designed for effortless elegance, this bracelet features a refined finish that complements both casual and dressy looks. A versatile accessory for eve",
+    "description_snippet": "An elegant bracelet featuring silver tones accented with stones, designed to add subtle sparkle to everyday and festive looks.",
+    "image_url": "https://s3aws.emilo.in/products/1769767486641-0b5a4692-665f-4a5c-88cd-db987986c322.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769767486641-0b5a4692-665f-4a5c-88cd-db987986c322.png"
+    ],
+    "price": 3499.0,
+    "stock": 80,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "ambiguous_generic_occasion_language"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml0pzn5p006kpw012nyxf9mo",
+    "vendor_id": "cml0ou6za003epw01w2xomzqt",
+    "vendor_category": "cml0olc910039pw01177zda8g",
+    "category": "Jewelry & Fashion Accessories",
+    "title": "Gold Stacked Bracelet",
+    "slug": "gold-stacked-bracelet-THE Jewel Room",
+    "brand": "The Jewel Room",
+    "description": "Designed for effortless elegance, this bracelet features a refined finish that complements both casual and dressy looks. A versatile accessory for eve A stylish stacked bracelet with a polished gold finish, perfect for layering and adding effortless elegance to everyday and occasion wear.",
+    "short_description": "Designed for effortless elegance, this bracelet features a refined finish that complements both casual and dressy looks. A versatile accessory for eve",
+    "description_snippet": "A stylish stacked bracelet with a polished gold finish, perfect for layering and adding effortless elegance to everyday and occasion wear.",
+    "image_url": "https://s3aws.emilo.in/products/1769767690115-410c86ab-c58c-48c2-80de-3ee434fd37b4.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769767690115-410c86ab-c58c-48c2-80de-3ee434fd37b4.png"
+    ],
+    "price": 3499.0,
+    "stock": 70,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml0q2f3c006spw01dk8bpi04",
+    "vendor_id": "cml0ou6za003epw01w2xomzqt",
+    "vendor_category": "cml0olc910039pw01177zda8g",
+    "category": "Jewelry & Fashion Accessories",
+    "title": "Drop Pearl Bracelet",
+    "slug": "drop-pearl-bracelet-THE Jewel Room",
+    "brand": "The Jewel Room",
+    "description": "Designed for effortless elegance, this bracelet features a refined finish that complements both casual and dressy looks. A versatile accessory for eve A graceful bracelet featuring delicate drop pearls, designed to add timeless elegance and a soft, refined touch to any look.",
+    "short_description": "Designed for effortless elegance, this bracelet features a refined finish that complements both casual and dressy looks. A versatile accessory for eve",
+    "description_snippet": "A graceful bracelet featuring delicate drop pearls, designed to add timeless elegance and a soft, refined touch to any look.",
+    "image_url": "https://s3aws.emilo.in/products/1769767819313-5367dc96-8620-4868-a5d6-058c382835bc.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769767819313-5367dc96-8620-4868-a5d6-058c382835bc.png"
+    ],
+    "price": 2999.0,
+    "stock": 70,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml0q7b8t007apw01owfj35sc",
+    "vendor_id": "cml0ou6za003epw01w2xomzqt",
+    "vendor_category": "cml0olc910039pw01177zda8g",
+    "category": "Jewelry & Fashion Accessories",
+    "title": "Gold Drop Earrings",
+    "slug": "gold-drop-earrings-THE Jewel Room",
+    "brand": "The Jewel Room",
+    "description": "Bold designs crafted to elevate your outfit instantly. Ideal for festive occasions, parties, and celebrations.",
+    "short_description": "Bold designs crafted to elevate your outfit instantly. Ideal for festive occasions, parties, and celebrations.",
+    "description_snippet": "Bold designs crafted to elevate your outfit instantly. Ideal for festive occasions, parties, and celebrations.",
+    "image_url": "https://s3aws.emilo.in/products/1769768046183-e6ac2535-7aac-443d-8500-452de66a9cc9.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769768046183-e6ac2535-7aac-443d-8500-452de66a9cc9.png"
+    ],
+    "price": 2499.0,
+    "stock": 80,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "ambiguous_generic_occasion_language"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml0qfrhu007ipw01qs48a0n9",
+    "vendor_id": "cml0ou6za003epw01w2xomzqt",
+    "vendor_category": "cml0olc910039pw01177zda8g",
+    "category": "Jewelry & Fashion Accessories",
+    "title": "Silver Oxidized Earings",
+    "slug": "silver-oxidized-earings-THE Jewel Room",
+    "brand": "The Jewel Room",
+    "description": "Bold designs crafted to elevate your outfit instantly. Ideal for festive occasions, parties, and celebrations. Intricately designed oxidized silver earrings featuring a parrot motif, perfect for adding a traditional and artistic touch to ethnic and fusion looks.",
+    "short_description": "Bold designs crafted to elevate your outfit instantly. Ideal for festive occasions, parties, and celebrations.",
+    "description_snippet": "Intricately designed oxidized silver earrings featuring a parrot motif, perfect for adding a traditional and artistic touch to ethnic and fusion looks.",
+    "image_url": "https://s3aws.emilo.in/products/1769768441434-d6eaf5e5-de70-4e6c-846f-c18ade83a495.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769768441434-d6eaf5e5-de70-4e6c-846f-c18ade83a495.png"
+    ],
+    "price": 1499.0,
+    "stock": 100,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml0qmhec0082pw01xf7uxrb8",
+    "vendor_id": "cml0ou6za003epw01w2xomzqt",
+    "vendor_category": "cml0olc910039pw01177zda8g",
+    "category": "Jewelry & Fashion Accessories",
+    "title": "Rosegold Studs Earrings",
+    "slug": "rosegold-studs-earrings-THE Jewel Room",
+    "brand": "The Jewel Room",
+    "description": "Bold designs crafted to elevate your outfit instantly. Ideal for festive occasions, parties, and celebrations. Elegant stud earrings with a soft rose gold finish, designed for everyday comfort and timeless, minimal style.",
+    "short_description": "Bold designs crafted to elevate your outfit instantly. Ideal for festive occasions, parties, and celebrations.",
+    "description_snippet": "Elegant stud earrings with a soft rose gold finish, designed for everyday comfort and timeless, minimal style.",
+    "image_url": "https://s3aws.emilo.in/products/1769768755229-ba6c89e1-9e5e-4ee6-9ecb-b439c715d28d.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769768755229-ba6c89e1-9e5e-4ee6-9ecb-b439c715d28d.png"
+    ],
+    "price": 2499.0,
+    "stock": 100,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml0ruttu00a3pw01uf9jbvg4",
+    "vendor_id": "cml0rdjct008ypw014fhrq2vs",
+    "vendor_category": "cml0r659g008tpw018zqjkdkb",
+    "category": "Eco-Friendly Home & Decor",
+    "title": "Plant Based candles",
+    "slug": "plant-based-candles-The Calm Planet",
+    "brand": "The Calm Planet",
+    "description": "Thoughtfully curated gifts made from plant-derived, natural materials for conscious living. Candles made from natural, plant-derived waxes, designed to burn clean while creating a calm, soothing atmosphere.",
+    "short_description": "Thoughtfully curated gifts made from plant-derived, natural materials for conscious living.",
+    "description_snippet": "Candles made from natural, plant-derived waxes, designed to burn clean while creating a calm, soothing atmosphere.",
+    "image_url": "https://s3aws.emilo.in/products/1769770822413-9d66b5b7-60fc-42e6-8377-67d8162a4fc3.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769770822413-9d66b5b7-60fc-42e6-8377-67d8162a4fc3.png"
+    ],
+    "price": 1499.0,
+    "stock": 50,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml0rz11g0001o201tuvskhap",
+    "vendor_id": "cml0rdjct008ypw014fhrq2vs",
+    "vendor_category": "cml0r659g008tpw018zqjkdkb",
+    "category": "Eco-Friendly Home & Decor",
+    "title": "Natural fiber décor items",
+    "slug": "natural-fiber-dcor-items-The Calm Planet",
+    "brand": "The Calm Planet",
+    "description": "Thoughtfully curated gifts made from plant-derived, natural materials for conscious living. Handcrafted décor made from natural fibers such as jute, cotton, and bamboo, designed to bring warmth, texture, and sustainable style to any space.",
+    "short_description": "Thoughtfully curated gifts made from plant-derived, natural materials for conscious living.",
+    "description_snippet": "Handcrafted décor made from natural fibers such as jute, cotton, and bamboo, designed to bring warmth, texture, and sustainable style to any space.",
+    "image_url": "https://s3aws.emilo.in/products/1769771018891-5c71a2fd-78d6-4608-aa96-c1bde8f4a822.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769771018891-5c71a2fd-78d6-4608-aa96-c1bde8f4a822.png"
+    ],
+    "price": 1999.0,
+    "stock": 60,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml0s2vel0009o201p45d71ys",
+    "vendor_id": "cml0rdjct008ypw014fhrq2vs",
+    "vendor_category": "cml0r659g008tpw018zqjkdkb",
+    "category": "Eco-Friendly Home & Decor",
+    "title": "Indoor plants & planters",
+    "slug": "indoor-plants-planters-The Calm Planet",
+    "brand": "The Calm Planet",
+    "description": "Thoughtfully curated gifts made from plant-derived, natural materials for conscious living. A curated selection of indoor plants and sustainable planters designed to bring freshness, calm, and natural beauty into everyday spaces.",
+    "short_description": "Thoughtfully curated gifts made from plant-derived, natural materials for conscious living.",
+    "description_snippet": "A curated selection of indoor plants and sustainable planters designed to bring freshness, calm, and natural beauty into everyday spaces.",
+    "image_url": "https://s3aws.emilo.in/products/1769771199292-74877a86-0606-4974-9a6c-cb85ff485531.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769771199292-74877a86-0606-4974-9a6c-cb85ff485531.png"
+    ],
+    "price": 799.0,
+    "stock": 100,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml0s9snf000po201a045f4zh",
+    "vendor_id": "cml0rdjct008ypw014fhrq2vs",
+    "vendor_category": "cml0qw58i008jpw01p5a85pr7",
+    "category": "Recycled & Upcycled Gifts",
+    "title": "Recycled paper notebooks & journals",
+    "slug": "recycled-paper-notebooks-journals-The Calm Planet",
+    "brand": "The Calm Planet",
+    "description": "Thoughtfully crafted products made from recycled and repurposed materials. Thoughtfully crafted from recycled paper, these notebooks and journals offer a sustainable way to write, plan, and create—perfect for everyday use and eco-friendly gifting.",
+    "short_description": "Thoughtfully crafted products made from recycled and repurposed materials.",
+    "description_snippet": "Thoughtfully crafted from recycled paper, these notebooks and journals offer a sustainable way to write, plan, and create—perfect for everyday use and eco-friendly gifting.",
+    "image_url": "https://s3aws.emilo.in/products/1769771519658-69edb2c9-7efc-4191-98e9-c2232b1c9d19.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769771519658-69edb2c9-7efc-4191-98e9-c2232b1c9d19.png"
+    ],
+    "price": 799.0,
+    "stock": 50,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml0sd2rt000xo201e8ofua1n",
+    "vendor_id": "cml0rdjct008ypw014fhrq2vs",
+    "vendor_category": "cml0qw58i008jpw01p5a85pr7",
+    "category": "Recycled & Upcycled Gifts",
+    "title": "Recycled & Upcycled Gifts",
+    "slug": "recycled-upcycled-gifts-The Calm Planet",
+    "brand": "The Calm Planet",
+    "description": "Thoughtfully crafted products made from recycled and repurposed materials. Unique décor items handcrafted from upcycled materials, designed to add character and sustainability to your living spaces while reducing waste.",
+    "short_description": "Thoughtfully crafted products made from recycled and repurposed materials.",
+    "description_snippet": "Unique décor items handcrafted from upcycled materials, designed to add character and sustainability to your living spaces while reducing waste.",
+    "image_url": "https://s3aws.emilo.in/products/1769771674887-3eaa698d-c47e-4654-9527-bd01d985b5ce.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769771674887-3eaa698d-c47e-4654-9527-bd01d985b5ce.png"
+    ],
+    "price": 1999.0,
+    "stock": 100,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml0shmuj001oo2016mr7f8bb",
+    "vendor_id": "cml0rdjct008ypw014fhrq2vs",
+    "vendor_category": "cml0qw58i008jpw01p5a85pr7",
+    "category": "Recycled & Upcycled Gifts",
+    "title": "Upcycled fabric bags & pouches",
+    "slug": "upcycled-fabric-bags-pouches-The Calm Planet",
+    "brand": "The Calm Planet",
+    "description": "Thoughtfully crafted products made from recycled and repurposed materials. Stylish and practical bags crafted from upcycled fabrics, designed to reduce waste while offering durability and everyday convenience.",
+    "short_description": "Thoughtfully crafted products made from recycled and repurposed materials.",
+    "description_snippet": "Stylish and practical bags crafted from upcycled fabrics, designed to reduce waste while offering durability and everyday convenience.",
+    "image_url": "https://s3aws.emilo.in/products/1769771887145-7a8eb38f-ea00-466e-bc2b-801d0afc020d.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769771887145-7a8eb38f-ea00-466e-bc2b-801d0afc020d.png"
+    ],
+    "price": 999.0,
+    "stock": 80,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml0slacn001zo2014c3iviu8",
+    "vendor_id": "cml0rdjct008ypw014fhrq2vs",
+    "vendor_category": "cml0r4bxr008opw01aktfdvmx",
+    "category": "Organic Wellness & Bath",
+    "title": "Organic skincare products",
+    "slug": "organic-skincare-products-The Calm Planet",
+    "brand": "The Calm Planet",
+    "description": "A thoughtfully curated collection of gifts made from natural, organic, and responsibly sourced ingredients. Designed to promote wellness, sustainabili Skincare made with natural, organic ingredients to nourish, protect, and care for your skin—free from harsh chemicals and mindful of the planet. Perfect for everyday self-care, conscious gifting, and eco-friendly lifestyles, this collection celebrates simplicity, purity, and nature-inspired care.",
+    "short_description": "A thoughtfully curated collection of gifts made from natural, organic, and responsibly sourced ingredients. Designed to promote wellness, sustainabili",
+    "description_snippet": "Skincare made with natural, organic ingredients to nourish, protect, and care for your skin—free from harsh chemicals and mindful of the planet. Perfect for everyday self-care,...",
+    "image_url": "https://s3aws.emilo.in/products/1769772058671-3241a203-aa8b-4910-8630-ea7c2b7071ea.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769772058671-3241a203-aa8b-4910-8630-ea7c2b7071ea.png"
+    ],
+    "price": 3499.0,
+    "stock": 100,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml0sosw2002ao201icnn50b1",
+    "vendor_id": "cml0rdjct008ypw014fhrq2vs",
+    "vendor_category": "cml0r4bxr008opw01aktfdvmx",
+    "category": "Organic Wellness & Bath",
+    "title": "Herbal teas & infusions",
+    "slug": "herbal-teas-infusions-The Calm Planet",
+    "brand": "The Calm Planet",
+    "description": "A thoughtfully curated collection of gifts made from natural, organic, and responsibly sourced ingredients. Designed to promote wellness, sustainability, and mindful living, these gifts are gentle on both people and the planet. Perfect for everyday self-care, conscious gifting, and eco-friendly lifestyles, this collection celebrates simplicity, purity, and nature-inspired care.",
+    "short_description": "A thoughtfully curated collection of gifts made from natural, organic, and responsibly sourced ingredients. Designed to promote wellness, sustainabili",
+    "description_snippet": "A thoughtfully curated collection of gifts made from natural, organic, and responsibly sourced ingredients. Designed to promote wellness, sustainability, and mindful living,...",
+    "image_url": "https://s3aws.emilo.in/products/1769772218625-e86ec32f-91f4-4607-882e-f25ef6e69aec.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769772218625-e86ec32f-91f4-4607-882e-f25ef6e69aec.png"
+    ],
+    "price": 3499.0,
+    "stock": 100,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml0sssdf002mo201jzzttrkh",
+    "vendor_id": "cml0rdjct008ypw014fhrq2vs",
+    "vendor_category": "cml0r4bxr008opw01aktfdvmx",
+    "category": "Organic Wellness & Bath",
+    "title": "Organic bath salts & scrubs",
+    "slug": "organic-bath-salts-scrubs-The Calm Planet",
+    "brand": "The Calm Planet",
+    "description": "A thoughtfully curated collection of gifts made from natural, organic, and responsibly sourced ingredients. Designed to promote wellness, sustainabili Made with natural, organic ingredients, these bath salts and scrubs gently cleanse, exfoliate, and relax the body while supporting mindful self-care. Perfect for everyday self-care, conscious gifting, and eco-friendly lifestyles, this collection celebrates simplicity, purity, and nature-inspired care.",
+    "short_description": "A thoughtfully curated collection of gifts made from natural, organic, and responsibly sourced ingredients. Designed to promote wellness, sustainabili",
+    "description_snippet": "Made with natural, organic ingredients, these bath salts and scrubs gently cleanse, exfoliate, and relax the body while supporting mindful self-care. Perfect for everyday...",
+    "image_url": "https://s3aws.emilo.in/products/1769772408269-ed844002-b490-4016-9c4f-ff87bb4fe1d5.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769772408269-ed844002-b490-4016-9c4f-ff87bb4fe1d5.png"
+    ],
+    "price": 2499.0,
+    "stock": 80,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml0x7yo10001s501lubeuasm",
+    "vendor_id": "cml0v3zdz0045o201qvj4hund",
+    "vendor_category": "cml0u88h80038o201hhcw0q2k",
+    "category": "Kids Arts & Crafts",
+    "title": "Arts & craft kits",
+    "slug": "arts-craft-kits-Giggle And Grow",
+    "brand": "Giggle and Grow",
+    "description": "A hands-on collection of DIY and creative kits designed to spark imagination, creativity, and learning. From arts and crafts to building and activity-based kits,",
+    "short_description": "A hands-on collection of DIY and creative kits designed to spark imagination, creativity, and learning. From arts and crafts to building and activity-based",
+    "description_snippet": "A hands-on collection of DIY and creative kits designed to spark imagination, creativity, and learning. From arts and crafts to building and activity-based kits,",
+    "image_url": "https://s3aws.emilo.in/products/1769779834637-e44c1637-9e07-46a5-bf8a-0bb2d809dadb.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769779834637-e44c1637-9e07-46a5-bf8a-0bb2d809dadb.png"
+    ],
+    "price": 2499.0,
+    "stock": 50,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml0xd8tp000cs501fuwvpwat",
+    "vendor_id": "cml0v3zdz0045o201qvj4hund",
+    "vendor_category": "cml0u88h80038o201hhcw0q2k",
+    "category": "Kids Arts & Crafts",
+    "title": "DIY Slime Kits",
+    "slug": "diy-slime-kits-Giggle And Grow",
+    "brand": "Giggle and Grow",
+    "description": "A hands-on collection of DIY and creative kits designed to spark imagination, creativity, and learning. From arts and crafts to building and activity- Exciting slime-making kits that let kids mix, create, and customize their own colorful slime. Designed for hands-on fun",
+    "short_description": "A hands-on collection of DIY and creative kits designed to spark imagination, creativity, and learning. From arts and crafts to building and activity-",
+    "description_snippet": "Exciting slime-making kits that let kids mix, create, and customize their own colorful slime. Designed for hands-on fun",
+    "image_url": "https://s3aws.emilo.in/products/1769780080314-7ad7f4fb-97cf-41e7-9d17-b468ac58e2ca.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769780080314-7ad7f4fb-97cf-41e7-9d17-b468ac58e2ca.png"
+    ],
+    "price": 1499.0,
+    "stock": 80,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml0xhl9q000qs5013vjlgoqs",
+    "vendor_id": "cml0v3zdz0045o201qvj4hund",
+    "vendor_category": "cml0u88h80038o201hhcw0q2k",
+    "category": "Kids Arts & Crafts",
+    "title": "Painting & coloring kits",
+    "slug": "painting-coloring-kits-Giggle And Grow",
+    "brand": "Giggle and Grow",
+    "description": "A hands-on collection of DIY and creative kits designed to spark imagination, creativity, and learning. From arts and crafts to building and activity- Creative kits designed to inspire artistic expression through painting, drawing, and coloring activities. Perfect for developing imagination, focus, and fine motor skills while making art fun and engaging.",
+    "short_description": "A hands-on collection of DIY and creative kits designed to spark imagination, creativity, and learning. From arts and crafts to building and activity-",
+    "description_snippet": "Creative kits designed to inspire artistic expression through painting, drawing, and coloring activities. Perfect for developing imagination, focus, and fine motor skills while...",
+    "image_url": "https://s3aws.emilo.in/products/1769780283961-4989917e-9b8d-43bd-8eee-fcbe19eacd6e.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769780283961-4989917e-9b8d-43bd-8eee-fcbe19eacd6e.png"
+    ],
+    "price": 1999.0,
+    "stock": 90,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml0xm0ez0011s50120mtdokp",
+    "vendor_id": "cml0v3zdz0045o201qvj4hund",
+    "vendor_category": "cml0u5vji0032o201xpg166lu",
+    "category": "Soft Toys & Plushies",
+    "title": "Soft toys & Plushies",
+    "slug": "soft-toys-plushies-Giggle And Grow",
+    "brand": "Giggle and Grow",
+    "description": "A cuddly collection of soft toys and plushies designed to bring comfort, joy, and endless hugs. Made with gentle materials and adorable designs, these Adorable plush toys inspired by favorite animals, designed to be soft, cuddly, and full of charm. Perfect for playtime, bedtime, and gifting, these animal plushies bring comfort and joy to kids of all ages.",
+    "short_description": "A cuddly collection of soft toys and plushies designed to bring comfort, joy, and endless hugs. Made with gentle materials and adorable designs, these",
+    "description_snippet": "Adorable plush toys inspired by favorite animals, designed to be soft, cuddly, and full of charm. Perfect for playtime, bedtime, and gifting, these animal plushies bring...",
+    "image_url": "https://s3aws.emilo.in/products/1769780490717-46ed1d92-7a45-4cd4-a307-085226cd6983.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769780490717-46ed1d92-7a45-4cd4-a307-085226cd6983.png"
+    ],
+    "price": 1099.0,
+    "stock": 50,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml0xpvkh001as501dfmlylum",
+    "vendor_id": "cml0v3zdz0045o201qvj4hund",
+    "vendor_category": "cml0u5vji0032o201xpg166lu",
+    "category": "Soft Toys & Plushies",
+    "title": "Teddy bears",
+    "slug": "teddy-bears-Giggle And Grow",
+    "brand": "Giggle and Grow",
+    "description": "A cuddly collection of soft toys and plushies designed to bring comfort, joy, and endless hugs. Made with gentle materials and adorable designs, these Classic, cuddly teddy bears designed to bring warmth, comfort, and smiles. Perfect for hugs, playtime, and heartfelt gifting for kids of all ages.",
+    "short_description": "A cuddly collection of soft toys and plushies designed to bring comfort, joy, and endless hugs. Made with gentle materials and adorable designs, these",
+    "description_snippet": "Classic, cuddly teddy bears designed to bring warmth, comfort, and smiles. Perfect for hugs, playtime, and heartfelt gifting for kids of all ages.",
+    "image_url": "https://s3aws.emilo.in/products/1769780670246-cdd440ef-5c60-4b6a-9472-65e73a104e33.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769780670246-cdd440ef-5c60-4b6a-9472-65e73a104e33.png"
+    ],
+    "price": 1599.0,
+    "stock": 60,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml0xtjid001ns501t1ru69f4",
+    "vendor_id": "cml0v3zdz0045o201qvj4hund",
+    "vendor_category": "cml0u5vji0032o201xpg166lu",
+    "category": "Soft Toys & Plushies",
+    "title": "Keychain plushies",
+    "slug": "keychain-plushies-Giggle And Grow",
+    "brand": "Giggle and Grow",
+    "description": "A cuddly collection of soft toys and plushies designed to bring comfort, joy, and endless hugs. Made with gentle materials and adorable designs, these Mini plushies designed as keychains, perfect for adding a touch of cuteness to bags, keys, and everyday accessories.",
+    "short_description": "A cuddly collection of soft toys and plushies designed to bring comfort, joy, and endless hugs. Made with gentle materials and adorable designs, these",
+    "description_snippet": "Mini plushies designed as keychains, perfect for adding a touch of cuteness to bags, keys, and everyday accessories.",
+    "image_url": "https://s3aws.emilo.in/products/1769780841206-4d5fff5c-aa7b-4093-9706-0187e14c8f2a.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769780841206-4d5fff5c-aa7b-4093-9706-0187e14c8f2a.png"
+    ],
+    "price": 599.0,
+    "stock": 120,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml0xwgt6001xs5012pkb4v91",
+    "vendor_id": "cml0v3zdz0045o201qvj4hund",
+    "vendor_category": "cml0tctfc002xo201hpycr57n",
+    "category": "Kids Musical Toys",
+    "title": "Drums & percussion sets",
+    "slug": "drums-percussion-sets-Giggle And Grow",
+    "brand": "Giggle and Grow",
+    "description": "A joyful collection of musical toys designed to introduce kids to rhythm, sound, and creative play. From fun instruments to interactive sound toys, th Fun and interactive percussion toys designed to introduce kids to rhythm, beats, and musical play. Perfect for developing coordination, creativity, and a love for music through hands-on fun.",
+    "short_description": "A joyful collection of musical toys designed to introduce kids to rhythm, sound, and creative play. From fun instruments to interactive sound toys, th",
+    "description_snippet": "Fun and interactive percussion toys designed to introduce kids to rhythm, beats, and musical play. Perfect for developing coordination, creativity, and a love for music through...",
+    "image_url": "https://s3aws.emilo.in/products/1769780979057-925bbbdf-071d-4b6f-8163-f8f1021b0f7d.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769780979057-925bbbdf-071d-4b6f-8163-f8f1021b0f7d.png"
+    ],
+    "price": 3499.0,
+    "stock": 50,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml0xzaj20028s501y75ib4p1",
+    "vendor_id": "cml0v3zdz0045o201qvj4hund",
+    "vendor_category": "cml0tctfc002xo201hpycr57n",
+    "category": "Kids Musical Toys",
+    "title": "Xylophones",
+    "slug": "xylophones-Giggle And Grow",
+    "brand": "Giggle and Grow",
+    "description": "A joyful collection of musical toys designed to introduce kids to rhythm, sound, and creative play. From fun instruments to interactive sound toys, th Colorful and engaging musical toys designed to introduce kids to sounds, notes, and rhythm. Xylophones encourage creativity, coordination, and early musical learning through playful exploration.",
+    "short_description": "A joyful collection of musical toys designed to introduce kids to rhythm, sound, and creative play. From fun instruments to interactive sound toys, th",
+    "description_snippet": "Colorful and engaging musical toys designed to introduce kids to sounds, notes, and rhythm. Xylophones encourage creativity, coordination, and early musical learning through...",
+    "image_url": "https://s3aws.emilo.in/products/1769781109335-261a85ad-cbad-45a3-bbaf-f39ea1c9cfeb.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769781109335-261a85ad-cbad-45a3-bbaf-f39ea1c9cfeb.png"
+    ],
+    "price": 1499.0,
+    "stock": 50,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml0y3761002ks501gsh7v9sg",
+    "vendor_id": "cml0v3zdz0045o201qvj4hund",
+    "vendor_category": "cml0tctfc002xo201hpycr57n",
+    "category": "Kids Musical Toys",
+    "title": "DJ & music mixer toys",
+    "slug": "dj-music-mixer-toys-Giggle And Grow",
+    "brand": "Giggle and Grow",
+    "description": "A joyful collection of musical toys designed to introduce kids to rhythm, sound, and creative play. From fun instruments to interactive sound toys, th Interactive music toys that let kids mix sounds, create beats, and explore rhythm like a real DJ. Designed to boost creativity, coordination, and musical curiosity through hands-on play.",
+    "short_description": "A joyful collection of musical toys designed to introduce kids to rhythm, sound, and creative play. From fun instruments to interactive sound toys, th",
+    "description_snippet": "Interactive music toys that let kids mix sounds, create beats, and explore rhythm like a real DJ. Designed to boost creativity, coordination, and musical curiosity through...",
+    "image_url": "https://s3aws.emilo.in/products/1769781292366-504650ca-5a88-4d4d-beca-a805941c2af8.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769781292366-504650ca-5a88-4d4d-beca-a805941c2af8.png"
+    ],
+    "price": 1599.0,
+    "stock": 70,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml0y5rkh002ss501r8zg96ez",
+    "vendor_id": "cml0v3zdz0045o201qvj4hund",
+    "vendor_category": "cml0tctfc002xo201hpycr57n",
+    "category": "Kids Musical Toys",
+    "title": "Toy guitars",
+    "slug": "toy-guitars-Giggle And Grow",
+    "brand": "Giggle and Grow",
+    "description": "A joyful collection of musical toys designed to introduce kids to rhythm, sound, and creative play. From fun instruments to interactive sound toys, th Fun and easy-to-play guitars designed to introduce kids to music and rhythm. Perfect for encouraging creativity, coordination, and imaginative musical play.",
+    "short_description": "A joyful collection of musical toys designed to introduce kids to rhythm, sound, and creative play. From fun instruments to interactive sound toys, th",
+    "description_snippet": "Fun and easy-to-play guitars designed to introduce kids to music and rhythm. Perfect for encouraging creativity, coordination, and imaginative musical play.",
+    "image_url": "https://s3aws.emilo.in/products/1769781413437-3d4dafdc-975f-4fbb-811a-f014ff809678.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769781413437-3d4dafdc-975f-4fbb-811a-f014ff809678.png"
+    ],
+    "price": 999.0,
+    "stock": 50,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml1yf8tf0019ma01nm1sc284",
+    "vendor_id": "cml1vlgfz0001ld011imgunbi",
+    "vendor_category": "cml1xsl8p000ald01fjlwo2lo",
+    "category": "Romantic Gifts & Hampers",
+    "title": "Forever Rose",
+    "slug": "forever-rose-Petal & Oak",
+    "brand": "Petal & Oak",
+    "description": "A gift chosen with intention, wrapped in romance, and meant to be remembered. A symbol of love that never fades, the Forever Rose is preserved at the height of its beauty to last for years. Each rose captures a moment meant to be held onto—unchanging, timeless, and deeply romantic.",
+    "short_description": "A gift chosen with intention, wrapped in romance, and meant to be remembered.",
+    "description_snippet": "A symbol of love that never fades, the Forever Rose is preserved at the height of its beauty to last for years. Each rose captures a moment meant to be held onto—unchanging,...",
+    "image_url": "https://s3aws.emilo.in/products/1769842320538-cddaf641-2f40-41c8-802b-8b6fc31ce7d1.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769842320538-cddaf641-2f40-41c8-802b-8b6fc31ce7d1.png"
+    ],
+    "price": 1099.0,
+    "stock": 150,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": false,
+    "manual_review_reasons": [],
+    "occasion_tags": [
+      {
+        "occasion": "Anniversary",
+        "confidence": 0.76,
+        "evidence": [
+          "Strong domain evidence (forever rose) in Romantic Gifts & Hampers"
+        ],
+        "match_type": "domain_attribute"
+      },
+      {
+        "occasion": "Valentine's Day",
+        "confidence": 0.82,
+        "evidence": [
+          "Strong domain evidence (forever rose, romance, romantic) in Romantic Gifts & Hampers"
+        ],
+        "match_type": "domain_attribute"
+      }
+    ],
+    "occasions": [
+      "Anniversary",
+      "Valentine's Day"
+    ]
+  },
+  {
+    "product_id": "cml1yj16q001ima015eajhwxy",
+    "vendor_id": "cml1vlgfz0001ld011imgunbi",
+    "vendor_category": "cml1xsl8p000ald01fjlwo2lo",
+    "category": "Romantic Gifts & Hampers",
+    "title": "Couple Perfumes",
+    "slug": "couple-perfumes-Petal & Oak",
+    "brand": "Petal & Oak",
+    "description": "A gift chosen with intention, wrapped in romance, and meant to be remembered. Created to be worn together, our Couple Perfumes are a harmonious pairing of two distinct scents—his and hers—designed to meet beautifully in between.",
+    "short_description": "A gift chosen with intention, wrapped in romance, and meant to be remembered.",
+    "description_snippet": "Created to be worn together, our Couple Perfumes are a harmonious pairing of two distinct scents—his and hers—designed to meet beautifully in between.",
+    "image_url": "https://s3aws.emilo.in/products/1769842498429-e81ce232-9ef9-4303-a472-dba8f1702960.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769842498429-e81ce232-9ef9-4303-a472-dba8f1702960.png"
+    ],
+    "price": 2999.0,
+    "stock": 100,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": false,
+    "manual_review_reasons": [],
+    "occasion_tags": [
+      {
+        "occasion": "Anniversary",
+        "confidence": 0.76,
+        "evidence": [
+          "Strong domain evidence (couple perfumes) in Romantic Gifts & Hampers"
+        ],
+        "match_type": "domain_attribute"
+      },
+      {
+        "occasion": "Valentine's Day",
+        "confidence": 0.82,
+        "evidence": [
+          "Strong domain evidence (couple perfumes, romance) in Romantic Gifts & Hampers"
+        ],
+        "match_type": "domain_attribute"
+      }
+    ],
+    "occasions": [
+      "Anniversary",
+      "Valentine's Day"
+    ]
+  },
+  {
+    "product_id": "cml1ylzk2001rma01028g7yiz",
+    "vendor_id": "cml1vlgfz0001ld011imgunbi",
+    "vendor_category": "cml1xsl8p000ald01fjlwo2lo",
+    "category": "Romantic Gifts & Hampers",
+    "title": "Luxury Chocolates",
+    "slug": "luxury-chocolates-Petal & Oak",
+    "brand": "Petal & Oak",
+    "description": "A gift chosen with intention, wrapped in romance, and meant to be remembered. Our Luxury Chocolates are crafted as an indulgence for the senses—rich, velvety, and beautifully refined. Each piece is made with the finest ingredients, blending deep cocoa notes with delicate sweetness to create moments of pure pleasure.",
+    "short_description": "A gift chosen with intention, wrapped in romance, and meant to be remembered.",
+    "description_snippet": "Our Luxury Chocolates are crafted as an indulgence for the senses—rich, velvety, and beautifully refined. Each piece is made with the finest ingredients, blending deep cocoa...",
+    "image_url": "https://s3aws.emilo.in/products/1769842634881-20f531d8-f7ed-43a1-aeab-c092b09aba53.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769842634881-20f531d8-f7ed-43a1-aeab-c092b09aba53.png"
+    ],
+    "price": 1699.0,
+    "stock": 80,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": false,
+    "manual_review_reasons": [],
+    "occasion_tags": [
+      {
+        "occasion": "Valentine's Day",
+        "confidence": 0.76,
+        "evidence": [
+          "Strong domain evidence (romance) in Romantic Gifts & Hampers"
+        ],
+        "match_type": "domain_attribute"
+      }
+    ],
+    "occasions": [
+      "Valentine's Day"
+    ]
+  },
+  {
+    "product_id": "cml1ynu4v0020ma016j68oyih",
+    "vendor_id": "cml1vlgfz0001ld011imgunbi",
+    "vendor_category": "cml1xsl8p000ald01fjlwo2lo",
+    "category": "Romantic Gifts & Hampers",
+    "title": "Body Oils",
+    "slug": "classic-romantic-gifts-Petal & Oak",
+    "brand": "Petal & Oak",
+    "description": "A gift chosen with intention, wrapped in romance, and meant to be remembered. Our Body Oils for Couples are created to be shared—silky blends that warm the skin and deepen connection. Infused with nourishing botanicals and softly sensual aromas, each oil glides effortlessly, leaving skin luminous, touchable, and delicately scented.",
+    "short_description": "A gift chosen with intention, wrapped in romance, and meant to be remembered.",
+    "description_snippet": "Our Body Oils for Couples are created to be shared—silky blends that warm the skin and deepen connection. Infused with nourishing botanicals and softly sensual aromas, each oil...",
+    "image_url": "https://s3aws.emilo.in/products/1769842722485-751d1005-cc02-459d-adb7-ce4df8b8912b.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769842722485-751d1005-cc02-459d-adb7-ce4df8b8912b.png"
+    ],
+    "price": 899.0,
+    "stock": 100,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": false,
+    "manual_review_reasons": [],
+    "occasion_tags": [
+      {
+        "occasion": "Valentine's Day",
+        "confidence": 0.82,
+        "evidence": [
+          "Strong domain evidence (romance, for couples) in Romantic Gifts & Hampers"
+        ],
+        "match_type": "domain_attribute"
+      }
+    ],
+    "occasions": [
+      "Valentine's Day"
+    ]
+  },
+  {
+    "product_id": "cml1yrx1l002dma01g01wvov4",
+    "vendor_id": "cml1vlgfz0001ld011imgunbi",
+    "vendor_category": "cml1xsl8p000ald01fjlwo2lo",
+    "category": "Romantic Gifts & Hampers",
+    "title": "Snacks Box",
+    "slug": "snacks-box-Petal & Oak",
+    "brand": "Petal & Oak",
+    "description": "A gift chosen with intention, wrapped in romance, and meant to be remembered. The Snacks Box for Couples is thoughtfully curated for sharing—a collection of sweet and savory treats made for cozy moments and quiet indulgence.",
+    "short_description": "A gift chosen with intention, wrapped in romance, and meant to be remembered.",
+    "description_snippet": "The Snacks Box for Couples is thoughtfully curated for sharing—a collection of sweet and savory treats made for cozy moments and quiet indulgence.",
+    "image_url": "https://s3aws.emilo.in/products/1769842912078-a6f81ab7-b6d0-4600-bbd5-853be8e05e02.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769842912078-a6f81ab7-b6d0-4600-bbd5-853be8e05e02.png"
+    ],
+    "price": 1799.0,
+    "stock": 60,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": false,
+    "manual_review_reasons": [],
+    "occasion_tags": [
+      {
+        "occasion": "Valentine's Day",
+        "confidence": 0.82,
+        "evidence": [
+          "Strong domain evidence (romance, for couples) in Romantic Gifts & Hampers"
+        ],
+        "match_type": "domain_attribute"
+      }
+    ],
+    "occasions": [
+      "Valentine's Day"
+    ]
+  },
+  {
+    "product_id": "cml1yv0uq002mma015rsyw05l",
+    "vendor_id": "cml1vlgfz0001ld011imgunbi",
+    "vendor_category": "cml1xxy3k000gld01lmldeic1",
+    "category": "Personalized Romantic Keepsakes",
+    "title": "Custom star map",
+    "slug": "custom-star-map-Petal & Oak",
+    "brand": "Petal & Oak",
+    "description": "A gift chosen with intention, wrapped in romance, and meant to be remembered. A moment written in the stars. Our Custom Star Map captures the exact alignment of the night sky from a date and place that changed everything—when you met, said yes, or began your forever.",
+    "short_description": "A gift chosen with intention, wrapped in romance, and meant to be remembered.",
+    "description_snippet": "A moment written in the stars. Our Custom Star Map captures the exact alignment of the night sky from a date and place that changed everything—when you met, said yes, or began...",
+    "image_url": "https://s3aws.emilo.in/products/1769843057737-3d6c36dc-8ef6-4189-879f-7d7595faa4cf.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769843057737-3d6c36dc-8ef6-4189-879f-7d7595faa4cf.png"
+    ],
+    "price": 999.0,
+    "stock": 100,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": false,
+    "manual_review_reasons": [],
+    "occasion_tags": [
+      {
+        "occasion": "Anniversary",
+        "confidence": 0.82,
+        "evidence": [
+          "Strong domain evidence (custom star map, date and place that changed everything, began your forever) in Personalized Romantic Keepsakes"
+        ],
+        "match_type": "domain_attribute"
+      },
+      {
+        "occasion": "Valentine's Day",
+        "confidence": 0.76,
+        "evidence": [
+          "Strong domain evidence (romance) in Personalized Romantic Keepsakes"
+        ],
+        "match_type": "domain_attribute"
+      }
+    ],
+    "occasions": [
+      "Anniversary",
+      "Valentine's Day"
+    ]
+  },
+  {
+    "product_id": "cml1yz3dz002zma01mrpgk7ta",
+    "vendor_id": "cml1vlgfz0001ld011imgunbi",
+    "vendor_category": "cml1xxy3k000gld01lmldeic1",
+    "category": "Personalized Romantic Keepsakes",
+    "title": "Personalized story book",
+    "slug": "personalized-story-book-Petal & Oak",
+    "brand": "Petal & Oak",
+    "description": "A gift chosen with intention, wrapped in romance, and meant to be remembered.",
+    "short_description": "A gift chosen with intention, wrapped in romance, and meant to be remembered.",
+    "description_snippet": "A gift chosen with intention, wrapped in romance, and meant to be remembered.",
+    "image_url": "https://s3aws.emilo.in/products/1769843247525-9886d5cf-d557-416f-aeb3-d7a7910863fc.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769843247525-9886d5cf-d557-416f-aeb3-d7a7910863fc.png"
+    ],
+    "price": 1499.0,
+    "stock": 100,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": false,
+    "manual_review_reasons": [],
+    "occasion_tags": [
+      {
+        "occasion": "Anniversary",
+        "confidence": 0.76,
+        "evidence": [
+          "Strong domain evidence (personalized story book) in Personalized Romantic Keepsakes"
+        ],
+        "match_type": "domain_attribute"
+      },
+      {
+        "occasion": "Valentine's Day",
+        "confidence": 0.76,
+        "evidence": [
+          "Strong domain evidence (romance) in Personalized Romantic Keepsakes"
+        ],
+        "match_type": "domain_attribute"
+      }
+    ],
+    "occasions": [
+      "Anniversary",
+      "Valentine's Day"
+    ]
+  },
+  {
+    "product_id": "cml1z2j130038ma011ple4wwy",
+    "vendor_id": "cml1vlgfz0001ld011imgunbi",
+    "vendor_category": "cml1y3ir8000hma01zboy5gts",
+    "category": "Couple & Long-Distance Gifts",
+    "title": "Couple Mugs",
+    "slug": "couple-mugs-Petal & Oak",
+    "brand": "Petal & Oak",
+    "description": "Keep the love alive with thoughtful long-distance relationship gifts for him and her Our Couple Mugs are made for shared mornings and quiet evenings—a simple ritual that feels a little more special together. Thoughtfully designed to complement one another, each mug reflects connection, warmth, and the comfort of being side by side.",
+    "short_description": "Keep the love alive with thoughtful long-distance relationship gifts for him and her",
+    "description_snippet": "Our Couple Mugs are made for shared mornings and quiet evenings—a simple ritual that feels a little more special together. Thoughtfully designed to complement one another, each...",
+    "image_url": "https://s3aws.emilo.in/products/1769843407301-bc3a2999-1d04-4d0d-b96b-e99cf048ca66.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769843407301-bc3a2999-1d04-4d0d-b96b-e99cf048ca66.png"
+    ],
+    "price": 1499.0,
+    "stock": 110,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": false,
+    "manual_review_reasons": [],
+    "occasion_tags": [
+      {
+        "occasion": "Anniversary",
+        "confidence": 0.76,
+        "evidence": [
+          "Strong domain evidence (couple mugs) in Couple & Long-Distance Gifts"
+        ],
+        "match_type": "domain_attribute"
+      },
+      {
+        "occasion": "Valentine's Day",
+        "confidence": 0.82,
+        "evidence": [
+          "Strong domain evidence (couple mugs, long-distance relationship) in Couple & Long-Distance Gifts"
+        ],
+        "match_type": "domain_attribute"
+      }
+    ],
+    "occasions": [
+      "Anniversary",
+      "Valentine's Day"
+    ]
+  },
+  {
+    "product_id": "cml1z50rh003hma01z28erisy",
+    "vendor_id": "cml1vlgfz0001ld011imgunbi",
+    "vendor_category": "cml1y3ir8000hma01zboy5gts",
+    "category": "Couple & Long-Distance Gifts",
+    "title": "Open When Letters",
+    "slug": "open-when-letters-Petal & Oak",
+    "brand": "Petal & Oak",
+    "description": "Keep the love alive with thoughtful long-distance relationship gifts for him and her Open When Letters are a collection of heartfelt messages meant to be opened at just the right moments—when you’re happy, missing each other, celebrating, or needing comfort. Each letter is written with intention, offering love, reassurance, laughter, and warmth when it’s needed most.",
+    "short_description": "Keep the love alive with thoughtful long-distance relationship gifts for him and her",
+    "description_snippet": "Open When Letters are a collection of heartfelt messages meant to be opened at just the right moments—when you’re happy, missing each other, celebrating, or needing comfort....",
+    "image_url": "https://s3aws.emilo.in/products/1769843523391-45919eeb-3c90-45dd-9a44-775059a7fe08.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769843523391-45919eeb-3c90-45dd-9a44-775059a7fe08.png"
+    ],
+    "price": 799.0,
+    "stock": 120,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": false,
+    "manual_review_reasons": [],
+    "occasion_tags": [
+      {
+        "occasion": "Anniversary",
+        "confidence": 0.76,
+        "evidence": [
+          "Strong domain evidence (open when letters) in Couple & Long-Distance Gifts"
+        ],
+        "match_type": "domain_attribute"
+      },
+      {
+        "occasion": "Valentine's Day",
+        "confidence": 0.82,
+        "evidence": [
+          "Strong domain evidence (open when letters, long-distance relationship) in Couple & Long-Distance Gifts"
+        ],
+        "match_type": "domain_attribute"
+      }
+    ],
+    "occasions": [
+      "Anniversary",
+      "Valentine's Day"
+    ]
+  },
+  {
+    "product_id": "cml1z8hhr0046ma01n209gnug",
+    "vendor_id": "cml1vlgfz0001ld011imgunbi",
+    "vendor_category": "cml1y3ir8000hma01zboy5gts",
+    "category": "Couple & Long-Distance Gifts",
+    "title": "Touch Bracelets",
+    "slug": "touch-bracelets-Petal & Oak",
+    "brand": "Petal & Oak",
+    "description": "Keep the love alive with thoughtful long-distance relationship gifts for him and her Touch Bracelets are designed to keep hearts connected, no matter the distance. With a simple touch, a gentle signal is sent to your partner’s bracelet—a quiet reminder that you’re thinking of them, right in that moment.",
+    "short_description": "Keep the love alive with thoughtful long-distance relationship gifts for him and her",
+    "description_snippet": "Touch Bracelets are designed to keep hearts connected, no matter the distance. With a simple touch, a gentle signal is sent to your partner’s bracelet—a quiet reminder that...",
+    "image_url": "https://s3aws.emilo.in/products/1769843686347-ba18352d-57bf-46f7-926a-843924c07d9a.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769843686347-ba18352d-57bf-46f7-926a-843924c07d9a.png"
+    ],
+    "price": 1999.0,
+    "stock": 120,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": false,
+    "manual_review_reasons": [],
+    "occasion_tags": [
+      {
+        "occasion": "Anniversary",
+        "confidence": 0.76,
+        "evidence": [
+          "Strong domain evidence (touch bracelets) in Couple & Long-Distance Gifts"
+        ],
+        "match_type": "domain_attribute"
+      },
+      {
+        "occasion": "Valentine's Day",
+        "confidence": 0.82,
+        "evidence": [
+          "Strong domain evidence (touch bracelets, long-distance relationship) in Couple & Long-Distance Gifts"
+        ],
+        "match_type": "domain_attribute"
+      }
+    ],
+    "occasions": [
+      "Anniversary",
+      "Valentine's Day"
+    ]
+  },
+  {
+    "product_id": "cml2022uc005vma01uzrw7xwh",
+    "vendor_id": "cml1zgm3a004jma010n42n89c",
+    "vendor_category": "cml0uasxm003eo201thwvbg5l",
+    "category": "Fragrances & Aromatic Candles",
+    "title": "Cherry Blossom Candle",
+    "slug": "cherry-blossom-candles-Veloria",
+    "brand": "Veloria",
+    "description": "Our Aromatic Candles are crafted to transform spaces into moments of calm and romance. Infused with carefully blended fragrance notes, each candle fil Our Cherry Blossom Candles capture the fleeting beauty of spring in bloom. Soft floral notes unfold gently, filling the space with a delicate sweetness that feels light, airy, and serenely romantic. Warm undertones add depth, creating an atmosphere that is calming, elegant, and quietly enchanting.",
+    "short_description": "Our Aromatic Candles are crafted to transform spaces into moments of calm and romance. Infused with carefully blended fragrance notes, each candle fil",
+    "description_snippet": "Our Cherry Blossom Candles capture the fleeting beauty of spring in bloom. Soft floral notes unfold gently, filling the space with a delicate sweetness that feels light, airy,...",
+    "image_url": "https://s3aws.emilo.in/products/1769845065979-cd5553d5-6a46-41b1-96f6-48d84118e427.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769845065979-cd5553d5-6a46-41b1-96f6-48d84118e427.png"
+    ],
+    "price": 1299.0,
+    "stock": 70,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": false,
+    "manual_review_reasons": [],
+    "occasion_tags": [
+      {
+        "occasion": "Valentine's Day",
+        "confidence": 0.76,
+        "evidence": [
+          "Strong domain evidence (romantic) in Fragrances & Aromatic Candles"
+        ],
+        "match_type": "domain_attribute"
+      }
+    ],
+    "occasions": [
+      "Valentine's Day"
+    ]
+  },
+  {
+    "product_id": "cml20640b0065ma01y6e9t4ep",
+    "vendor_id": "cml1zgm3a004jma010n42n89c",
+    "vendor_category": "cml0uasxm003eo201thwvbg5l",
+    "category": "Fragrances & Aromatic Candles",
+    "title": "Lavender Candle",
+    "slug": "lavender-candles-Veloria",
+    "brand": "Veloria",
+    "description": "Our Aromatic Candles are crafted to transform spaces into moments of calm and romance. Infused with carefully blended fragrance notes, each candle fil Our Lavender Candles are crafted to bring peace and gentle comfort to your space. Soft, soothing lavender notes fill the air with a calming aroma that relaxes the mind and eases the senses. Subtle herbal warmth adds balance, creating an atmosphere perfect for rest, reflection, and quiet moments.",
+    "short_description": "Our Aromatic Candles are crafted to transform spaces into moments of calm and romance. Infused with carefully blended fragrance notes, each candle fil",
+    "description_snippet": "Our Lavender Candles are crafted to bring peace and gentle comfort to your space. Soft, soothing lavender notes fill the air with a calming aroma that relaxes the mind and...",
+    "image_url": "https://s3aws.emilo.in/products/1769845254049-76d4928a-1a78-4fee-8778-fec5d3fd2758.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769845254049-76d4928a-1a78-4fee-8778-fec5d3fd2758.png"
+    ],
+    "price": 1499.0,
+    "stock": 120,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml20be0l006fma01xkej1wo0",
+    "vendor_id": "cml1zgm3a004jma010n42n89c",
+    "vendor_category": "cml0uasxm003eo201thwvbg5l",
+    "category": "Fragrances & Aromatic Candles",
+    "title": "WOODÉ Soap",
+    "slug": "wood-soaps-Veloria",
+    "brand": "Veloria",
+    "description": "Our Perfume Soaps transform everyday cleansing into a ritual of elegance. Infused with refined fragrance notes and crafted with care, each soap gently A warm, woody cleanse with a refined, lasting scent.",
+    "short_description": "Our Perfume Soaps transform everyday cleansing into a ritual of elegance. Infused with refined fragrance notes and crafted with care, each soap gently",
+    "description_snippet": "A warm, woody cleanse with a refined, lasting scent.",
+    "image_url": "https://s3aws.emilo.in/products/1769845500020-05390054-065f-4a2d-8041-092e00f46f20.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769845500020-05390054-065f-4a2d-8041-092e00f46f20.png"
+    ],
+    "price": 599.0,
+    "stock": 150,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml20ed4d006pma01oi5xtf0d",
+    "vendor_id": "cml1zgm3a004jma010n42n89c",
+    "vendor_category": "cml0uasxm003eo201thwvbg5l",
+    "category": "Fragrances & Aromatic Candles",
+    "title": "WOODÉ Perfume",
+    "slug": "perfumes-Veloria",
+    "brand": "Veloria",
+    "description": "A timeless scent that lingers like a beautiful memory. A warm, woody cleanse with a refined, lasting scent.",
+    "short_description": "A timeless scent that lingers like a beautiful memory.",
+    "description_snippet": "A warm, woody cleanse with a refined, lasting scent.",
+    "image_url": "https://s3aws.emilo.in/products/1769845638337-b17988b7-b980-4844-bdfc-e56a72361120.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769845638337-b17988b7-b980-4844-bdfc-e56a72361120.png"
+    ],
+    "price": 1499.0,
+    "stock": 120,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml20hug7006zma01wmup7kui",
+    "vendor_id": "cml1zgm3a004jma010n42n89c",
+    "vendor_category": "cml0uasxm003eo201thwvbg5l",
+    "category": "Fragrances & Aromatic Candles",
+    "title": "WOODÉ Solid Perfumes",
+    "slug": "solid-perfumes-Veloria",
+    "brand": "Veloria",
+    "description": "Our Solid Perfumes are a modern expression of fragrance—compact, elegant, and effortlessly intimate. Crafted with rich balms and refined scent notes, A warm, woody cleanse with a refined, lasting scent.",
+    "short_description": "Our Solid Perfumes are a modern expression of fragrance—compact, elegant, and effortlessly intimate. Crafted with rich balms and refined scent notes,",
+    "description_snippet": "A warm, woody cleanse with a refined, lasting scent.",
+    "image_url": "https://s3aws.emilo.in/products/1769845801213-eb44eb3f-42d6-4331-b492-5a0b69995cc6.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769845801213-eb44eb3f-42d6-4331-b492-5a0b69995cc6.png"
+    ],
+    "price": 799.0,
+    "stock": 110,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml20n2iv007jma01c5o50cfi",
+    "vendor_id": "cml1zgm3a004jma010n42n89c",
+    "vendor_category": "cml0uasxm003eo201thwvbg5l",
+    "category": "Fragrances & Aromatic Candles",
+    "title": "FLORIA Soap",
+    "slug": "floria-soaps-Veloria",
+    "brand": "Veloria",
+    "description": "Our Perfume Soaps transform everyday cleansing into a ritual of elegance. Infused with refined fragrance notes and crafted with care, each soap gently A timeless floral aroma that leaves skin smooth and scented.",
+    "short_description": "Our Perfume Soaps transform everyday cleansing into a ritual of elegance. Infused with refined fragrance notes and crafted with care, each soap gently",
+    "description_snippet": "A timeless floral aroma that leaves skin smooth and scented.",
+    "image_url": "https://s3aws.emilo.in/products/1769846045395-7a41e8e0-b1cc-42fa-bdd2-e5967fe704b0.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769846045395-7a41e8e0-b1cc-42fa-bdd2-e5967fe704b0.png"
+    ],
+    "price": 599.0,
+    "stock": 120,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml20sv3o0083ma01yf0e81hq",
+    "vendor_id": "cml1zgm3a004jma010n42n89c",
+    "vendor_category": "cml0uasxm003eo201thwvbg5l",
+    "category": "Fragrances & Aromatic Candles",
+    "title": "FLORIA Solid Perfume",
+    "slug": "floria-solid-perfume-Veloria",
+    "brand": "Veloria",
+    "description": "Our Solid Perfumes are a modern expression of fragrance—compact, elegant, and effortlessly intimate. Crafted with rich balms and refined scent notes, they melt softly into the skin, releasing a subtle, long-lasting aroma that stays close.",
+    "short_description": "Our Solid Perfumes are a modern expression of fragrance—compact, elegant, and effortlessly intimate. Crafted with rich balms and refined scent notes,",
+    "description_snippet": "Our Solid Perfumes are a modern expression of fragrance—compact, elegant, and effortlessly intimate. Crafted with rich balms and refined scent notes, they melt softly into the...",
+    "image_url": "https://s3aws.emilo.in/products/1769846315965-0a8da2f7-2942-4ca2-9e28-dbff27728c2d.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769846315965-0a8da2f7-2942-4ca2-9e28-dbff27728c2d.png"
+    ],
+    "price": 899.0,
+    "stock": 120,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml20x9sf0092ma014yb26mg1",
+    "vendor_id": "cml1zgm3a004jma010n42n89c",
+    "vendor_category": "cml0uasxm003eo201thwvbg5l",
+    "category": "Fragrances & Aromatic Candles",
+    "title": "FRESÉ Perfume Soap",
+    "slug": "fres-perfume-soap-Veloria",
+    "brand": "Veloria",
+    "description": "Our Perfume Soaps transform everyday cleansing into a ritual of elegance. Infused with refined fragrance notes and crafted with care, each soap gently A crisp, airy scent that feels clean and effortlessly refreshing.",
+    "short_description": "Our Perfume Soaps transform everyday cleansing into a ritual of elegance. Infused with refined fragrance notes and crafted with care, each soap gently",
+    "description_snippet": "A crisp, airy scent that feels clean and effortlessly refreshing.",
+    "image_url": "https://s3aws.emilo.in/products/1769846520285-295ee046-26d4-47a6-a362-b2a0f53e1746.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769846520285-295ee046-26d4-47a6-a362-b2a0f53e1746.png"
+    ],
+    "price": 499.0,
+    "stock": 50,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml21b9ra009nma017m1pormr",
+    "vendor_id": "cml1zgm3a004jma010n42n89c",
+    "vendor_category": "cml0uasxm003eo201thwvbg5l",
+    "category": "Fragrances & Aromatic Candles",
+    "title": "FRESÉ Perfume",
+    "slug": "fres-perfume-Veloria",
+    "brand": "Veloria",
+    "description": "A timeless scent that lingers like a beautiful memory. A crisp, airy scent that feels clean and effortlessly refreshing.",
+    "short_description": "A timeless scent that lingers like a beautiful memory.",
+    "description_snippet": "A crisp, airy scent that feels clean and effortlessly refreshing.",
+    "image_url": "https://s3aws.emilo.in/products/1769847174210-4cee1607-c22c-407b-8647-02c6e1fd9100.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769847174210-4cee1607-c22c-407b-8647-02c6e1fd9100.png"
+    ],
+    "price": 1599.0,
+    "stock": 100,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml21e6yd009xma01ndk4tomp",
+    "vendor_id": "cml1zgm3a004jma010n42n89c",
+    "vendor_category": "cml0uasxm003eo201thwvbg5l",
+    "category": "Fragrances & Aromatic Candles",
+    "title": "FRESÉ Solid Perfume",
+    "slug": "fres-solid-perfume-Veloria",
+    "brand": "Veloria",
+    "description": "Our Solid Perfumes are a modern expression of fragrance—compact, elegant, and effortlessly intimate. Crafted with rich balms and refined scent notes, A crisp, airy scent that feels clean and effortlessly refreshing.",
+    "short_description": "Our Solid Perfumes are a modern expression of fragrance—compact, elegant, and effortlessly intimate. Crafted with rich balms and refined scent notes,",
+    "description_snippet": "A crisp, airy scent that feels clean and effortlessly refreshing.",
+    "image_url": "https://s3aws.emilo.in/products/1769847310410-f0b1f1b7-4f86-484c-95bb-04ef2bb042cb.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769847310410-f0b1f1b7-4f86-484c-95bb-04ef2bb042cb.png"
+    ],
+    "price": 899.0,
+    "stock": 100,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml23pglt00b9ma01231jdiu8",
+    "vendor_id": "cml21tavh00a7ma018cjo99db",
+    "vendor_category": "cml0ug1d6003to201xuwjkmcn",
+    "category": "Gift Wrapping & Stationery",
+    "title": "Gift Sets & Bundles",
+    "slug": "gift-sets-bundles-The Gift Atelier",
+    "brand": "The Gift Atelier",
+    "description": "Our Gift Accessories are designed to elevate every gift with thoughtful detail and refined style. From elegant wrapping and premium boxes to ribbons, Our Gift Sets & Bundles are thoughtfully curated to make gifting effortless and elegant. Each set brings together beautifully selected items that complement one another, creating a complete and meaningful gifting experience.",
+    "short_description": "Our Gift Accessories are designed to elevate every gift with thoughtful detail and refined style. From elegant wrapping and premium boxes to ribbons,",
+    "description_snippet": "Our Gift Sets & Bundles are thoughtfully curated to make gifting effortless and elegant. Each set brings together beautifully selected items that complement one another,...",
+    "image_url": "https://s3aws.emilo.in/products/1769851195146-9dc5e1dc-13ac-483e-b0bf-aed4d816550b.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769851195146-9dc5e1dc-13ac-483e-b0bf-aed4d816550b.png"
+    ],
+    "price": 3499.0,
+    "stock": 60,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml23wcf300brma01lh4gwfj4",
+    "vendor_id": "cml21tavh00a7ma018cjo99db",
+    "vendor_category": "cml0ug1d6003to201xuwjkmcn",
+    "category": "Gift Wrapping & Stationery",
+    "title": "Wax Seals & Stickers",
+    "slug": "wax-seals-stickers-The Gift Atelier",
+    "brand": "The Gift Atelier",
+    "description": "Our Gift Accessories are designed to elevate every gift with thoughtful detail and refined style. From elegant wrapping and premium boxes to ribbons, Our Wax Seals & Stickers add a timeless, elegant touch to gifting and correspondence. Designed to seal with beauty and intention, they bring character, charm, and a sense of occasion to every package, card, or note.",
+    "short_description": "Our Gift Accessories are designed to elevate every gift with thoughtful detail and refined style. From elegant wrapping and premium boxes to ribbons,",
+    "description_snippet": "Our Wax Seals & Stickers add a timeless, elegant touch to gifting and correspondence. Designed to seal with beauty and intention, they bring character, charm, and a sense of...",
+    "image_url": "https://s3aws.emilo.in/products/1769851516973-c257fee3-f9a9-4af4-bd96-f0c61fba30fd.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769851516973-c257fee3-f9a9-4af4-bd96-f0c61fba30fd.png"
+    ],
+    "price": 499.0,
+    "stock": 120,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml23z9no00c0ma01z8gwc7dl",
+    "vendor_id": "cml21tavh00a7ma018cjo99db",
+    "vendor_category": "cml0ug1d6003to201xuwjkmcn",
+    "category": "Gift Wrapping & Stationery",
+    "title": "Gift Boxes",
+    "slug": "gift-boxes-The Gift Atelier",
+    "brand": "The Gift Atelier",
+    "description": "Our Gift Accessories are designed to elevate every gift with thoughtful detail and refined style. From elegant wrapping and premium boxes to ribbons, Our Gift Boxes are designed to present your gifts with elegance and intention. Crafted from premium materials and finished with refined details, each box adds a sense of occasion before it is even opened.",
+    "short_description": "Our Gift Accessories are designed to elevate every gift with thoughtful detail and refined style. From elegant wrapping and premium boxes to ribbons,",
+    "description_snippet": "Our Gift Boxes are designed to present your gifts with elegance and intention. Crafted from premium materials and finished with refined details, each box adds a sense of...",
+    "image_url": "https://s3aws.emilo.in/products/1769851652774-6db874d6-78e4-4dbd-8a36-0d985360f61f.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769851652774-6db874d6-78e4-4dbd-8a36-0d985360f61f.png"
+    ],
+    "price": 699.0,
+    "stock": 110,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml242bmq00cama01re1lv2cz",
+    "vendor_id": "cml21tavh00a7ma018cjo99db",
+    "vendor_category": "cml0ue769003no201f7vi986z",
+    "category": "Gift Cards",
+    "title": "Digital Gift Cards",
+    "slug": "digital-gift-cards-The Gift Atelier",
+    "brand": "The Gift Atelier",
+    "description": "Our Gift Cards are the perfect expression of thoughtful giving—simple, refined, and endlessly meaningful. Designed for moments when choice matters mos Our Digital Gift Cards offer effortless gifting with a thoughtful touch. Instantly delivered and beautifully designed, they are perfect for last-minute surprises while still feeling personal and refined.",
+    "short_description": "Our Gift Cards are the perfect expression of thoughtful giving—simple, refined, and endlessly meaningful. Designed for moments when choice matters mos",
+    "description_snippet": "Our Digital Gift Cards offer effortless gifting with a thoughtful touch. Instantly delivered and beautifully designed, they are perfect for last-minute surprises while still...",
+    "image_url": "https://s3aws.emilo.in/products/1769851796791-d9d61866-fdc9-43fb-8fb8-6a1b38117718.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769851796791-d9d61866-fdc9-43fb-8fb8-6a1b38117718.png"
+    ],
+    "price": 1499.0,
+    "stock": 110,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml248vz700cnma01oi7pl820",
+    "vendor_id": "cml21tavh00a7ma018cjo99db",
+    "vendor_category": "cml0ue769003no201f7vi986z",
+    "category": "Gift Cards",
+    "title": "Physical Gift Cards",
+    "slug": "physical-gift-cards-The Gift Atelier",
+    "brand": "The Gift Atelier",
+    "description": "Our Gift Cards are the perfect expression of thoughtful giving—simple, refined, and endlessly meaningful. Designed for moments when choice matters mos Our Physical Gift Cards are beautifully crafted to be held, gifted, and cherished. Designed with premium finishes and timeless style, they turn a simple gesture into a meaningful keepsake.",
+    "short_description": "Our Gift Cards are the perfect expression of thoughtful giving—simple, refined, and endlessly meaningful. Designed for moments when choice matters mos",
+    "description_snippet": "Our Physical Gift Cards are beautifully crafted to be held, gifted, and cherished. Designed with premium finishes and timeless style, they turn a simple gesture into a...",
+    "image_url": "https://s3aws.emilo.in/products/1769852099929-f260b7c4-588e-49a6-a723-192a093ec20e.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769852099929-f260b7c4-588e-49a6-a723-192a093ec20e.png"
+    ],
+    "price": 1999.0,
+    "stock": 120,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml24c2ud00cwma0159lobyxs",
+    "vendor_id": "cml21tavh00a7ma018cjo99db",
+    "vendor_category": "cml0ue769003no201f7vi986z",
+    "category": "Gift Cards",
+    "title": "Open-Value Gift Cards",
+    "slug": "open-value-gift-cards-The Gift Atelier",
+    "brand": "The Gift Atelier",
+    "description": "Our Gift Cards are the perfect expression of thoughtful giving—simple, refined, and endlessly meaningful. Designed for moments when choice matters mos Our Open-Value Gift Cards offer complete flexibility, allowing you to choose the amount that suits your occasion. Thoughtfully designed and effortlessly refined, they give your recipient the freedom to select exactly what they love.",
+    "short_description": "Our Gift Cards are the perfect expression of thoughtful giving—simple, refined, and endlessly meaningful. Designed for moments when choice matters mos",
+    "description_snippet": "Our Open-Value Gift Cards offer complete flexibility, allowing you to choose the amount that suits your occasion. Thoughtfully designed and effortlessly refined, they give your...",
+    "image_url": "https://s3aws.emilo.in/products/1769852251271-eb76644b-32da-405e-84f1-e6e476a6373d.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769852251271-eb76644b-32da-405e-84f1-e6e476a6373d.png"
+    ],
+    "price": 1999.0,
+    "stock": 80,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml24fnp600d5ma01bepjidr4",
+    "vendor_id": "cml21tavh00a7ma018cjo99db",
+    "vendor_category": "cml0ue769003no201f7vi986z",
+    "category": "Gift Cards",
+    "title": "Seasonal Gift Cards",
+    "slug": "seasonal-gift-cards-The Gift Atelier",
+    "brand": "The Gift Atelier",
+    "description": "Our Gift Cards are the perfect expression of thoughtful giving—simple, refined, and endlessly meaningful. Designed for moments when choice matters mos Our Seasonal Gift Cards are thoughtfully designed to reflect the spirit of each celebration. Featuring festive details and refined finishes, they add a timely and meaningful touch to your gifting.",
+    "short_description": "Our Gift Cards are the perfect expression of thoughtful giving—simple, refined, and endlessly meaningful. Designed for moments when choice matters mos",
+    "description_snippet": "Our Seasonal Gift Cards are thoughtfully designed to reflect the spirit of each celebration. Featuring festive details and refined finishes, they add a timely and meaningful...",
+    "image_url": "https://s3aws.emilo.in/products/1769852416007-a7ddb805-412a-407d-97f5-71b70a81f01a.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769852416007-a7ddb805-412a-407d-97f5-71b70a81f01a.png"
+    ],
+    "price": 1299.0,
+    "stock": 50,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "ambiguous_generic_occasion_language"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml24k7im00drma01dhef25nv",
+    "vendor_id": "cml21tavh00a7ma018cjo99db",
+    "vendor_category": "cml0ug1d6003to201xuwjkmcn",
+    "category": "Gift Wrapping & Stationery",
+    "title": "Gretting cards",
+    "slug": "gretting-cards-The Gift Atelier",
+    "brand": "The Gift Atelier",
+    "description": "Our Gift Accessories are designed to elevate every gift with thoughtful detail and refined style. From elegant wrapping and premium boxes to ribbons, Our Greeting Cards are thoughtfully designed to help you express what words alone sometimes cannot. From heartfelt messages to simple sentiments, each card adds a personal and meaningful touch to every gift.",
+    "short_description": "Our Gift Accessories are designed to elevate every gift with thoughtful detail and refined style. From elegant wrapping and premium boxes to ribbons,",
+    "description_snippet": "Our Greeting Cards are thoughtfully designed to help you express what words alone sometimes cannot. From heartfelt messages to simple sentiments, each card adds a personal and...",
+    "image_url": "https://s3aws.emilo.in/products/1769852629078-ba24cf5b-3adf-45fd-86ea-aac14c34ef3b.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769852629078-ba24cf5b-3adf-45fd-86ea-aac14c34ef3b.png"
+    ],
+    "price": 1099.0,
+    "stock": 115,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": true,
+    "manual_review_reasons": [
+      "no_clear_occasion_evidence"
+    ],
+    "occasion_tags": [],
+    "occasions": []
+  },
+  {
+    "product_id": "cml25qcml00foma016eap5ggb",
+    "vendor_id": "cml24w7at00e0ma01492d51nh",
+    "vendor_category": "cml256swj00elma01jdp2zgfb",
+    "category": "Festive & Luxury Gift Hampers",
+    "title": "Holi Dry fruits hampers",
+    "slug": "holi-dry-fruits-hampers-Joy of Giving",
+    "brand": "Joy of Giving",
+    "description": "Our Dry Fruits Hampers are thoughtfully curated with the finest selection of premium nuts and dried fruits. Beautifully presented and rich in flavor, Our Holi Dry Fruits Hampers are thoughtfully curated to celebrate the festival of colors with health, happiness, and togetherness. Featuring a premium assortment of handpicked dry fruits in bright, festive packaging, each hamper blends tradition with thoughtful indulgence.",
+    "short_description": "Our Dry Fruits Hampers are thoughtfully curated with the finest selection of premium nuts and dried fruits. Beautifully presented and rich in flavor,",
+    "description_snippet": "Our Holi Dry Fruits Hampers are thoughtfully curated to celebrate the festival of colors with health, happiness, and togetherness. Featuring a premium assortment of handpicked...",
+    "image_url": "https://s3aws.emilo.in/products/1769854594318-16948993-8c99-45b2-87d5-3198bb2fa68f.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769854594318-16948993-8c99-45b2-87d5-3198bb2fa68f.png"
+    ],
+    "price": 2499.01,
+    "stock": 100,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": false,
+    "manual_review_reasons": [],
+    "occasion_tags": [
+      {
+        "occasion": "Holi",
+        "confidence": 0.98,
+        "evidence": [
+          "Explicit 'Holi' in title",
+          "Explicit 'Holi' in product description"
+        ],
+        "match_type": "explicit_title"
+      }
+    ],
+    "occasions": [
+      "Holi"
+    ]
+  },
+  {
+    "product_id": "cml25ud8z00fwma01io80v02y",
+    "vendor_id": "cml24w7at00e0ma01492d51nh",
+    "vendor_category": "cml256swj00elma01jdp2zgfb",
+    "category": "Festive & Luxury Gift Hampers",
+    "title": "Christmas Dry fruits hampers",
+    "slug": "christmas-dry-fruits-hampers-Joy of Giving",
+    "brand": "Joy of Giving",
+    "description": "Our Dry Fruits Hampers are thoughtfully curated with the finest selection of premium nuts and dried fruits. Beautifully presented and rich in flavor, Our Christmas Dry Fruits Hampers are thoughtfully curated to bring warmth and goodness to the holiday season. Featuring a premium selection of handpicked dry fruits, beautifully presented in festive packaging, each hamper is designed to spread joy and celebration.",
+    "short_description": "Our Dry Fruits Hampers are thoughtfully curated with the finest selection of premium nuts and dried fruits. Beautifully presented and rich in flavor,",
+    "description_snippet": "Our Christmas Dry Fruits Hampers are thoughtfully curated to bring warmth and goodness to the holiday season. Featuring a premium selection of handpicked dry fruits,...",
+    "image_url": "https://s3aws.emilo.in/products/1769854782785-4796be3b-7539-4e7d-ae38-cfa676b536fe.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769854782785-4796be3b-7539-4e7d-ae38-cfa676b536fe.png"
+    ],
+    "price": 1999.0,
+    "stock": 60,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": false,
+    "manual_review_reasons": [],
+    "occasion_tags": [
+      {
+        "occasion": "Christmas",
+        "confidence": 0.98,
+        "evidence": [
+          "Explicit 'Christmas' in title",
+          "Explicit 'Christmas' in product description"
+        ],
+        "match_type": "explicit_title"
+      }
+    ],
+    "occasions": [
+      "Christmas"
+    ]
+  },
+  {
+    "product_id": "cml263uqb00g4ma01vaxh1tt2",
+    "vendor_id": "cml24w7at00e0ma01492d51nh",
+    "vendor_category": "cml256swj00elma01jdp2zgfb",
+    "category": "Festive & Luxury Gift Hampers",
+    "title": "Holi Luxury Gift Hampers",
+    "slug": "holi-luxury-gift-hampers-Joy of Giving",
+    "brand": "Joy of Giving",
+    "description": "Our Luxury Gift Hampers are thoughtfully curated to offer an exceptional gifting experience. Each hamper brings together premium selections—refined tr Our Holi Luxury Gift Hampers are thoughtfully curated to celebrate the festival of colors with elegance and joy. Each hamper features a refined selection of premium treats, festive essentials, and beautifully designed packaging that reflects the vibrant spirit of Holi.",
+    "short_description": "Our Luxury Gift Hampers are thoughtfully curated to offer an exceptional gifting experience. Each hamper brings together premium selections—refined tr",
+    "description_snippet": "Our Holi Luxury Gift Hampers are thoughtfully curated to celebrate the festival of colors with elegance and joy. Each hamper features a refined selection of premium treats,...",
+    "image_url": "https://s3aws.emilo.in/products/1769855226091-d8b4457d-71c2-4ae2-9f44-f2240bf3c51e.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769855226091-d8b4457d-71c2-4ae2-9f44-f2240bf3c51e.png"
+    ],
+    "price": 2999.0,
+    "stock": 60,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": false,
+    "manual_review_reasons": [],
+    "occasion_tags": [
+      {
+        "occasion": "Holi",
+        "confidence": 0.98,
+        "evidence": [
+          "Explicit 'Holi' in title",
+          "Explicit 'Holi' in product description"
+        ],
+        "match_type": "explicit_title"
+      }
+    ],
+    "occasions": [
+      "Holi"
+    ]
+  },
+  {
+    "product_id": "cml265ss000gcma01l3qqapo5",
+    "vendor_id": "cml24w7at00e0ma01492d51nh",
+    "vendor_category": "cml256swj00elma01jdp2zgfb",
+    "category": "Festive & Luxury Gift Hampers",
+    "title": "Diwali Luxury Gift Hampers",
+    "slug": "diwali-luxury-gift-hampers-Joy of Giving",
+    "brand": "Joy of Giving",
+    "description": "Our Luxury Gift Hampers are thoughtfully curated to offer an exceptional gifting experience. Each hamper brings together premium selections—refined tr Our Diwali Luxury Gift Hampers are curated to celebrate the festival with elegance and indulgence. Each hamper features a refined selection of premium treats, festive essentials, and beautifully crafted details, all presented in sophisticated Diwali-inspired packaging.",
+    "short_description": "Our Luxury Gift Hampers are thoughtfully curated to offer an exceptional gifting experience. Each hamper brings together premium selections—refined tr",
+    "description_snippet": "Our Diwali Luxury Gift Hampers are curated to celebrate the festival with elegance and indulgence. Each hamper features a refined selection of premium treats, festive...",
+    "image_url": "https://s3aws.emilo.in/products/1769855316508-9c34fd3d-32d5-4e73-9412-51f4f4d0bfe7.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769855316508-9c34fd3d-32d5-4e73-9412-51f4f4d0bfe7.png"
+    ],
+    "price": 3499.0,
+    "stock": 50,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": false,
+    "manual_review_reasons": [],
+    "occasion_tags": [
+      {
+        "occasion": "Diwali",
+        "confidence": 0.98,
+        "evidence": [
+          "Explicit 'Diwali' in title",
+          "Explicit 'Diwali' in product description"
+        ],
+        "match_type": "explicit_title"
+      }
+    ],
+    "occasions": [
+      "Diwali"
+    ]
+  },
+  {
+    "product_id": "cml267wyv00gkma01cxgwlxi6",
+    "vendor_id": "cml24w7at00e0ma01492d51nh",
+    "vendor_category": "cml256swj00elma01jdp2zgfb",
+    "category": "Festive & Luxury Gift Hampers",
+    "title": "Christmas Luxury Gift Hampers",
+    "slug": "christmas-luxury-gift-hampers-Joy of Giving",
+    "brand": "Joy of Giving",
+    "description": "Our Luxury Gift Hampers are thoughtfully curated to offer an exceptional gifting experience. Each hamper brings together premium selections—refined tr Our Christmas Luxury Gift Hampers are thoughtfully curated to celebrate the season with warmth and elegance. Each hamper features a refined selection of premium treats, festive delights, and beautifully crafted details, all presented in sophisticated holiday packaging.",
+    "short_description": "Our Luxury Gift Hampers are thoughtfully curated to offer an exceptional gifting experience. Each hamper brings together premium selections—refined tr",
+    "description_snippet": "Our Christmas Luxury Gift Hampers are thoughtfully curated to celebrate the season with warmth and elegance. Each hamper features a refined selection of premium treats, festive...",
+    "image_url": "https://s3aws.emilo.in/products/1769855415131-d57e3f3a-eeb0-42a9-b099-4a1e6819b4e2.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769855415131-d57e3f3a-eeb0-42a9-b099-4a1e6819b4e2.png"
+    ],
+    "price": 1998.99,
+    "stock": 60,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": false,
+    "manual_review_reasons": [],
+    "occasion_tags": [
+      {
+        "occasion": "Christmas",
+        "confidence": 0.98,
+        "evidence": [
+          "Explicit 'Christmas' in title",
+          "Explicit 'Christmas' in product description"
+        ],
+        "match_type": "explicit_title"
+      }
+    ],
+    "occasions": [
+      "Christmas"
+    ]
+  },
+  {
+    "product_id": "cml26bih100gsma01a8f9m500",
+    "vendor_id": "cml24w7at00e0ma01492d51nh",
+    "vendor_category": "cml258vol00eqma01a56hvc3y",
+    "category": "Personal Celebration Gifts",
+    "title": "Engagement Gift",
+    "slug": "engagement-gift-Joy of Giving",
+    "brand": "Joy of Giving",
+    "description": "Personal Celebrations honor life’s most cherished moments—birthdays, anniversaries, engagements, weddings, and milestones that deserve to be remembere An Engagement Gift is a celebration of love, commitment, and new beginnings. Thoughtfully chosen to honor this special milestone, each gift reflects warmth, joy, and heartfelt wishes for the couple’s journey ahead.",
+    "short_description": "Personal Celebrations honor life’s most cherished moments—birthdays, anniversaries, engagements, weddings, and milestones that deserve to be remembere",
+    "description_snippet": "An Engagement Gift is a celebration of love, commitment, and new beginnings. Thoughtfully chosen to honor this special milestone, each gift reflects warmth, joy, and heartfelt...",
+    "image_url": "https://s3aws.emilo.in/products/1769855584285-b496cab2-3ac1-49c3-9eed-997687e8eab3.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769855584285-b496cab2-3ac1-49c3-9eed-997687e8eab3.png"
+    ],
+    "price": 2499.0,
+    "stock": 100,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": false,
+    "manual_review_reasons": [],
+    "occasion_tags": [
+      {
+        "occasion": "Engagement",
+        "confidence": 0.98,
+        "evidence": [
+          "Explicit 'Engagement' in title",
+          "Explicit 'Engagement' in product description"
+        ],
+        "match_type": "explicit_title"
+      }
+    ],
+    "occasions": [
+      "Engagement"
+    ]
+  },
+  {
+    "product_id": "cml26hwjr00h8ma01ppapz91y",
+    "vendor_id": "cml24w7at00e0ma01492d51nh",
+    "vendor_category": "cml258vol00eqma01a56hvc3y",
+    "category": "Personal Celebration Gifts",
+    "title": "Housewarming Gifts",
+    "slug": "housewarming-gifts-Joy of Giving",
+    "brand": "Joy of Giving",
+    "description": "Personal Celebrations honor life’s most cherished moments—birthdays, anniversaries, engagements, weddings, and milestones that deserve to be remembere Our Housewarming Gifts are thoughtfully chosen to celebrate new beginnings and the joy of a new home. From tasteful décor to meaningful keepsakes, each gift is designed to bring warmth, comfort, and positive energy into every space.",
+    "short_description": "Personal Celebrations honor life’s most cherished moments—birthdays, anniversaries, engagements, weddings, and milestones that deserve to be remembere",
+    "description_snippet": "Our Housewarming Gifts are thoughtfully chosen to celebrate new beginnings and the joy of a new home. From tasteful décor to meaningful keepsakes, each gift is designed to...",
+    "image_url": "https://s3aws.emilo.in/products/1769855880273-7f544a95-29fb-4d80-8e43-1d78f877e56f.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769855880273-7f544a95-29fb-4d80-8e43-1d78f877e56f.png"
+    ],
+    "price": 3499.0,
+    "stock": 88,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": false,
+    "manual_review_reasons": [],
+    "occasion_tags": [
+      {
+        "occasion": "Housewarming",
+        "confidence": 0.98,
+        "evidence": [
+          "Explicit 'Housewarming' in title",
+          "Explicit 'Housewarming' in product description"
+        ],
+        "match_type": "explicit_title"
+      }
+    ],
+    "occasions": [
+      "Housewarming"
+    ]
+  },
+  {
+    "product_id": "cml26fw1x00h0ma01wk59t9q7",
+    "vendor_id": "cml24w7at00e0ma01492d51nh",
+    "vendor_category": "cml258vol00eqma01a56hvc3y",
+    "category": "Personal Celebration Gifts",
+    "title": "Baby Shower & Newborn Gifts",
+    "slug": "baby-shower-newborn-gifts-Joy of Giving",
+    "brand": "Joy of Giving",
+    "description": "Personal Celebrations honor life’s most cherished moments—birthdays, anniversaries, engagements, weddings, and milestones that deserve to be remembere Our Baby Shower & Newborn Gifts are thoughtfully curated to celebrate new beginnings and precious first moments. From gentle keepsakes to beautifully selected essentials, each gift is chosen with care, warmth, and love.",
+    "short_description": "Personal Celebrations honor life’s most cherished moments—birthdays, anniversaries, engagements, weddings, and milestones that deserve to be remembere",
+    "description_snippet": "Our Baby Shower & Newborn Gifts are thoughtfully curated to celebrate new beginnings and precious first moments. From gentle keepsakes to beautifully selected essentials, each...",
+    "image_url": "https://s3aws.emilo.in/products/1769855788128-6b310c48-def8-4555-af07-7a16f34e1402.png",
+    "files": [
+      "https://s3aws.emilo.in/products/1769855788128-6b310c48-def8-4555-af07-7a16f34e1402.png"
+    ],
+    "price": 2999.0,
+    "stock": 112,
+    "status": "ACTIVE",
+    "is_approved": true,
+    "is_deleted": false,
+    "is_eligible": true,
+    "ineligible_reasons": [],
+    "has_noisy_description": false,
+    "manual_review": false,
+    "manual_review_reasons": [],
+    "occasion_tags": [
+      {
+        "occasion": "Baby Shower",
+        "confidence": 0.98,
+        "evidence": [
+          "Explicit 'Baby Shower' in title",
+          "Explicit 'Baby Shower' in product description"
+        ],
+        "match_type": "explicit_title"
+      }
+    ],
+    "occasions": [
+      "Baby Shower"
+    ]
+  }
+]
