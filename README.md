@@ -1,42 +1,59 @@
-# OccasionAI — Occasion-Based Gift Recommendation System
+# OccasionAI — Occasion-Based Product Recommendation Engine
 
-OccasionAI is a full-stack gift recommendation web application built with **FastAPI**, **Scikit-learn (TF-IDF + Cosine Similarity)**, and **React + TypeScript**. Users can pick or type an occasion—such as Birthday, Wedding, Diwali, or Corporate Gifting—and get ranked gift suggestions with relevance scores and matching reasons.
+**OccasionAI** is an NLP-driven gift recommendation system built with **Python, Scikit-learn (TF-IDF + Cosine Similarity), and FastAPI**, paired with a **React + TypeScript** interface for interactive occasion testing. Given an occasion query (such as *Birthday*, *Wedding*, *Diwali*, or *Corporate Gifting*), it normalizes and classifies occasion intent, enforces cross-occasion isolation, and ranks catalog items with similarity scores and matching evidence.
 
 ---
 
 ## Problem Statement
 
-Searching for gifts by occasion on regular e-commerce sites usually falls short for a few reasons:
-- **Keyword mismatch:** Basic search only looks for exact words in product titles. A query like *"Housewarming"* or *"Corporate Gifting"* often misses good items if those exact words aren't in the title.
-- **Wrong occasion overlap:** Without proper occasion boundaries, unrelated products (like romantic Valentine's gifts) can show up under Corporate or Baby Shower searches.
-- **Cold-start catalogs:** Collaborative filtering needs large user click histories, which don't exist for smaller or newly curated catalogs.
-- **No explanation:** Most tools show a list of items without telling the user why a product fits that occasion.
+Standard product search and basic recommendation filters often struggle with occasion-based gifting:
+- **Keyword-Only Search Blindness:** Exact-word title matching misses relevant products when the occasion phrase (such as *"Housewarming"* or *"Corporate Gifting"*) does not appear verbatim in the product title.
+- **Cross-Occasion Leakage:** Loose matching lets gifts from one occasion bleed into unrelated queries (for example, romantic Valentine's gifts appearing under Corporate or Baby Shower queries).
+- **Cold-Start Catalogs:** Collaborative filtering relies on historical user interaction logs, which are unavailable for newly curated or smaller catalogs.
+- **Opaque Rankings:** Many recommendation tools output lists without explaining why a product matches the requested occasion.
 
 ---
 
 ## Project Goal
 
-- Keep recommendations relevant to the selected occasion without cross-occasion bleed (`Precision@5 = 1.00` on evaluation queries).
-- Run completely locally using enriched catalog metadata and TF-IDF ranking—no historical user logs or external paid LLM API keys needed at runtime.
-- Show a match score and clear matching tags on every product card so recommendations are easy to trust.
-- Provide a clean, responsive UI with quick occasion chips, free-text search, and Light/Dark mode support.
+- **Strict Occasion Precision:** Maintain clean occasion boundaries (`Precision@5 = 1.00` on evaluation queries) using evidence-backed occasion classification and a **6-stage gated TF-IDF recommender**.
+- **Deterministic Offline Enrichment & Zero Runtime LLM Cost:** Pre-process and enrich catalog payloads reproducibly (`preprocessing.py` → `data/enriched_products.json`) so runtime inference runs locally with low latency and no external paid LLM API keys.
+- **Explainable Output:** Return match confidence scores and explicit matching evidence tags alongside each recommended item.
+- **Interactive Evaluation UI:** Provide a single-view React + TypeScript interface with occasion input/chips, inline ranked product cards below the input, empty-state handling, Light/Dark theme support, and local product images.
 
 ---
 
 ## Use Cases
 
-- **Personal Milestones:** Finding gift ideas for *Birthday*, *Wedding*, *Anniversary*, *Engagement*, *Housewarming*, and *Baby Shower*.
-- **Festive & Seasonal Gifting:** Picking suitable gifts for *Diwali*, *Holi*, and *Christmas*.
-- **Corporate Gifting:** Filtering safe, professional gift options for *Corporate Gifting* without personal or romantic items leaking in.
-- **Catalog Merchandising:** Acting as a lightweight recommendation backend for curated gifting storefronts.
+- **Personal Celebrations:** Finding gifts for *Birthday*, *Wedding*, *Anniversary*, *Engagement*, *Housewarming*, and *Baby Shower*.
+- **Festive & Seasonal Gifting:** Recommending relevant items for *Diwali*, *Holi*, and *Christmas*.
+- **Corporate Gifting:** Surfacing appropriate gifts for *Corporate Gifting* without personal or romantic item overlap.
+- **Cold-Start Catalog Ranking:** Serving ranked occasion recommendations on curated product payloads (`product_id` / `productId`, `vendor_id` / `vendorId`, `vendor_category`, `vendor_category_desc`, `title`, `description`, `files`).
+
+---
+
+## Recommendation Approach
+
+Instead of relying purely on uncalibrated keyword search or external LLM calls at request time, the system uses:
+1. **Catalog Normalization & Enrichment (`data_loader.py`, `preprocessing.py`):** Extracts catalog fields cleanly and builds structured text representations from titles, descriptions, and vendor category metadata into `data/enriched_products.json`.
+2. **Occasion Classification & Alias Handling (`occasion_classifier.py`, `config.py`):** Maps user queries and aliases to canonical occasions with supporting evidence and fallback/empty-state handling when a query is unrecognized or unmatched.
+3. **6-Stage Gated TF-IDF Ranking (`recommender.py`):** Combines occasion gating/isolation rules with `TfidfVectorizer` and `cosine_similarity` scoring so high-similarity items stay aligned with the target occasion.
 
 ---
 
 ## Tech Stack
 
-- **Backend & ML:** Python, FastAPI, Pydantic v2, Scikit-learn (`TfidfVectorizer`, `cosine_similarity`), Uvicorn
+- **ML & Backend:** Python, FastAPI, Pydantic v2, Scikit-learn (`TfidfVectorizer`, `cosine_similarity`), Uvicorn
 - **Frontend:** React 19, TypeScript, Vite, Tailwind CSS
-- **Testing & Verification:** Pytest (`38` automated tests), Headless Chromium UI checks
+- **Testing & Verification:** Pytest (`38` automated tests across classifier, recommender, and API), Headless Chromium UI checks
+
+---
+
+## API Usage
+
+Start the FastAPI backend (default `http://127.0.0.1:8000`) and inspect interactive docs at `/docs`:
+- **Health Check:** `GET /health` — verifies service status and loaded catalog/model readiness.
+- **Recommendations:** Query or payload endpoint accepting an `occasion` string and returning ranked products with relevance scores, match evidence, title, category, description snippet, and media `files`.
 
 ---
 
